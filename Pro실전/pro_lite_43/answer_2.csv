@@ -1,0 +1,288 @@
+id,text,intent
+1,I wanted $100 but only got $20,wrong_amount_of_cash_received
+2,"The other bank confirmed a transfer I made, but this account is not reflecting it yet.",balance_not_updated_after_bank_transfer
+3,Help.  My card is broken.,card_not_working
+4,I think my card has been used by somebody else since I was never in the little town where some transactions on this bill have come from. Please stop this right away.,compromised_card
+5,after going over my transactions for the last couple of months I noticed a pretty large charge that I know I did not make. I know it's been a while but can I still dispute this charge?,direct_debit_payment_not_recognised
+6,What do I do to close my account?,terminate_account
+7,I was just giving the wrong amount by the ATM. How do I request cash back at this point? The app is showing the amount that I actually requested even though that's not what I got.,wrong_amount_of_cash_received
+8,do i have to talk to someone to close an account or can i in the app,terminate_account
+9,What are ways to test why my card might not be working?,card_not_working
+10,What should I do if my physical card isn't working?,card_not_working
+11,What are the reasons for my beneficiary not being allowed?,beneficiary_not_allowed
+12,I received the wrong amount of cash.,wrong_amount_of_cash_received
+13,"I was trying to make a transfer and got an error message telling me it was not possible to make the transfer. This has never happened before, what happened?",beneficiary_not_allowed
+14,How long do transfers take to show up in my account?,balance_not_updated_after_bank_transfer
+15,A couple weeks ago there was a debit taken from my account from a transaction I don't recall. Is it possible to trace this transaction to make sure I'm not being scammed?,direct_debit_payment_not_recognised
+16,Why didn't my transfer to a beneficiary go through?,beneficiary_not_allowed
+17,I don't know where a direct debit payment came from,direct_debit_payment_not_recognised
+18,I could only take the amount of money that was available to me which was less then I expected.,wrong_amount_of_cash_received
+19,I am not happy with your service and request that my account be terminated!,terminate_account
+20,"HELP! I tried to get cash and it gave me some, but not the right amount!",wrong_amount_of_cash_received
+21,"This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.",beneficiary_not_allowed
+22,I got a message that my transfer is not possible.  What is happening?  I need this to go through please.,beneficiary_not_allowed
+23,"I normally have no issues making transfers, so why am I suddenly being told it is not possible?",beneficiary_not_allowed
+24,"Hi, I'm trying to by some crypto and the app isn't allowing it. I really want to exchange this, what am I doing wrong?",beneficiary_not_allowed
+25,I seem to be unable to make any transactions.,card_not_working
+26,Why was my account deducted from a seller when I didn't approve of it?,direct_debit_payment_not_recognised
+27,My transfer to another account was not allowed. Why is that?,beneficiary_not_allowed
+28,My card is not working when I try to use it.,card_not_working
+29,I got some cash but it wasn't the right amount.,wrong_amount_of_cash_received
+30,I may need to dispute a Direct Debit payment.,direct_debit_payment_not_recognised
+31,Can I exchange USD and GBP from the app?,exchange_via_app
+32,"Could it be that I deactivated my card, its not working?",card_not_working
+33,Can this app help me exchange currencies?,exchange_via_app
+34,The cash I asked for still hasn't been received,wrong_amount_of_cash_received
+35,What's wrong with my card? The clerk at the grocery store said it was declined.,card_not_working
+36,need to exchange currencies,exchange_via_app
+37,The account transfer I was trying to do failed.,beneficiary_not_allowed
+38,Why can't I see a transfer to my account?,beneficiary_not_allowed
+39,How do I get my card to work?,card_not_working
+40,The ATM is showing it gave me the money I requested but I didn't get that amount.,wrong_amount_of_cash_received
+41,I was only given $20 after trying to withdraw $100,wrong_amount_of_cash_received
+42,Can I use your app to exchange between USD and GBP,exchange_via_app
+43,Why is my beneficiary being denies?,beneficiary_not_allowed
+44,Please delete my account.,terminate_account
+45,How long does it take for money to transfer as my balance hasn't been updated,balance_not_updated_after_bank_transfer
+46,Why can't I transfer to a beneficiary?,beneficiary_not_allowed
+47,Is there a way to make my money usable in another country?,exchange_via_app
+48,What should I do if I think that someone might be using me card?,compromised_card
+49,How long does it typically take to make a transfer from a UK bank? I just made one and it hasn't shown up in my account yet.,balance_not_updated_after_bank_transfer
+50,Why can't my beneficiary access my account?,beneficiary_not_allowed
+51,I need to terminate my account immediately.,terminate_account
+52,Someone else may be using my card.  There are transactions I don't recognize.,compromised_card
+53,A direct debit payment I didn't do shows in my app,direct_debit_payment_not_recognised
+54,I want my account deleted!,terminate_account
+55,I completed a transfer that isn't showing up on my account.,balance_not_updated_after_bank_transfer
+56,Why wasn't my bank balance updated?,balance_not_updated_after_bank_transfer
+57,I can't get my card to work.,card_not_working
+58,I am upset with your service.  Please delete my account.,terminate_account
+59,My card is not working.,card_not_working
+60,I do not recognize a direct debit payment that I see on my app,direct_debit_payment_not_recognised
+61,I can't get my actual card to work,card_not_working
+62,So I just went to the ATM to get some cash.  I input that I needed 100 pounds but I only got 80.  I have the receipt  and I am in need of the extra money.  How do I go about obtaining the missing amount?,wrong_amount_of_cash_received
+63,Why is there a direct debit payment on my statement that I didn't do?,direct_debit_payment_not_recognised
+64,I didn't get the all the cash i wanted from the atm,wrong_amount_of_cash_received
+65,What's the process for terminating an account?,beneficiary_not_allowed
+66,$20 came out instead of $100,wrong_amount_of_cash_received
+67,"I went to withdraw some cash earlier today, but seems the ATM gave me the wrong amount of cash! The amount showing up in the app is a lot more",wrong_amount_of_cash_received
+68,I didn't get the correct amount of money from the ATM machine,wrong_amount_of_cash_received
+69,How do I get a refund for an unauthorized direct debit payment?,direct_debit_payment_not_recognised
+70,Can you tell me why the transfer isn't showing up on my account?,balance_not_updated_after_bank_transfer
+71,There are fraudulent charges that I didn't make on my card. Can you please put in the safeguards necessary to stop this from happening anymore?,compromised_card
+72,Why hasn't the money I transferred into my account shown up yet?,balance_not_updated_after_bank_transfer
+73,Can I use this app to change dollars into euros?,exchange_via_app
+74,why didnt my account allow a transfer,beneficiary_not_allowed
+75,Why did I not get the amount I specified at the ATM?,wrong_amount_of_cash_received
+76,I made a transfer but my balance hasn't been updated,balance_not_updated_after_bank_transfer
+77,Can I exchange currencies with this app?,exchange_via_app
+78,Where's the money I transferred into my account?,balance_not_updated_after_bank_transfer
+79,am suspicious of my card's security,card_not_working
+80,Why does my transfer keep generating an error message?,beneficiary_not_allowed
+81,My statement shows charges for things I never purchased. Were my account details stolen?,compromised_card
+82,Is it possible to delete the account?,terminate_account
+83,Today I used my card at a restaurant and it was declined. Why?,card_not_working
+84,How do I change my AUD into GBP?,exchange_via_app
+85,i'm not satisfied with the services and no longer want to be a customer,terminate_account
+86,I see a direct debit transaction that I didn't make.,direct_debit_payment_not_recognised
+87,How can I fix this? The ATM gave me more cash than I'd asked for.,wrong_amount_of_cash_received
+88,Why is there a direct debit to my account? I didn't do that.,direct_debit_payment_not_recognised
+89,looking back on my transactions from a couple of months ago I have noticed a charge that is fairly large that I'm certain was not completed by me. I know it has been a while but can I please dispute this charge?,direct_debit_payment_not_recognised
+90,My card was declined today when eating and I need to know what's wrong.,card_not_working
+91,There is unusual activity on my account and I believe someone took my card.,compromised_card
+92,The transfer to my account was not allowed.,beneficiary_not_allowed
+93,"I may need to exchange my USD for GBP, can your app do that?",exchange_via_app
+94,"hey, I think someone stole my card numbers. There is a purchase showing up on my app from a store pretty far away from me.. I really need that money back to pay my rent.",compromised_card
+95,The money would not transfer to a beneficiary.,beneficiary_not_allowed
+96,Can I use your app to exchange USD for GBP?,exchange_via_app
+97,I got less cash than what I specified for through the ATM.,wrong_amount_of_cash_received
+98,My card isn't letting me purchase something and I wanted to know why.,card_not_working
+99,My card no longer works.,card_not_working
+100,There is a suspicious direct debit payment.,direct_debit_payment_not_recognised
+101,It kept my cash,wrong_amount_of_cash_received
+102,I would like to dispute a direct debit transaction,direct_debit_payment_not_recognised
+103,Can I dispute a debit payment that I am seeing that I didn't make from a couple of months ago?,direct_debit_payment_not_recognised
+104,Freeze my account it's been hacked.,compromised_card
+105,I sees some suspicious spending on my credit card that I don't recall I had made. What should I do?,compromised_card
+106,"I froze my account, but how do I order a replacement card?",compromised_card
+107,There is a payment showing that I know I didn't make. I didn't use my card that day and I'm sure of it. Can you please cancel that transaction and return my money? Thankyou,direct_debit_payment_not_recognised
+108,Could you please explain why I received a message that my transfer is not possible? I've never had any problems making a transfer in the past.,beneficiary_not_allowed
+109,Is there a longer processing time for international bank transfers?,balance_not_updated_after_bank_transfer
+110,How do I exchange currencies using this app?,exchange_via_app
+111,Will declined funds I tried to withdraw be returned to me?,wrong_amount_of_cash_received
+112,Why wasn't my payment to beneficiary X approved?,beneficiary_not_allowed
+113,How long until my transfer will be available to me,balance_not_updated_after_bank_transfer
+114,Will it be possible to change from USD to GBP with this App?,exchange_via_app
+115,HOW LONG TO TAKE THE TIME TO SOLVE,balance_not_updated_after_bank_transfer
+116,I can't recognise this Direct Debit payment.,direct_debit_payment_not_recognised
+117,Is there a way for you to find out why my account was deducted from a seller when I didn't approve of it?,direct_debit_payment_not_recognised
+118,what is this charge i didnt do it what can i do,direct_debit_payment_not_recognised
+119,Why did I only get $20 when I tried to get $100,wrong_amount_of_cash_received
+120,Unknown direct deposit,direct_debit_payment_not_recognised
+121,I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?,card_not_working
+122,A false direct debit payment is showing in my app,direct_debit_payment_not_recognised
+123,Someone might have had access to my card.,compromised_card
+124,I want to terminate my account,terminate_account
+125,How do I stop fraud to my account?,compromised_card
+126,My accounts been charged a payment for something I didn't make.,direct_debit_payment_not_recognised
+127,what amount of time does it take for a transfer to reflect and be available,balance_not_updated_after_bank_transfer
+128,Where is the transfer to my account?,balance_not_updated_after_bank_transfer
+129,I don't recognize some transactions.  Is someone else using it?,compromised_card
+130,This company sucks! Can you delete my account?,terminate_account
+131,The ATM is messed up. It gave me less than I wanted.,wrong_amount_of_cash_received
+132,my cash balance less than what I thought,wrong_amount_of_cash_received
+133,I want to transfer money to a beneficiery. Why can't I?,beneficiary_not_allowed
+134,How can I exchange currencies using your app?,exchange_via_app
+135,My balance was not updated after transferring money.,balance_not_updated_after_bank_transfer
+136,Why is there a direct debit set up in my name?,direct_debit_payment_not_recognised
+137,It shows that the transfer on my account wasn't allowed.,balance_not_updated_after_bank_transfer
+138,My card stopped working when I use it,card_not_working
+139,Do international transfers take longer?? I made a transfer from France 2 days ago but it's still not there yet...,balance_not_updated_after_bank_transfer
+140,There are transactions that I don't recognize. What do I do if I think someone is using my card?,compromised_card
+141,I have an unknown direct debit payment on my account,direct_debit_payment_not_recognised
+142,What's going on? My card wont accept any transactions.,card_not_working
+143,I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?,compromised_card
+144,How long does it take for an international transfer into my account?,balance_not_updated_after_bank_transfer
+145,"please delete my account, your services are not up to par.",terminate_account
+146,The balance does not appear to have updated.,balance_not_updated_after_bank_transfer
+147,It seems someone used my card! There are a few transactions from a small town in the middle of nowhere that I definitely have not made! Please prevent them from using it immediately!,compromised_card
+148,What do I need to do to get cash back? The ATM gave me the wrong amount that I requested but the app is showing the amount to be correct.,wrong_amount_of_cash_received
+149,I need to transfer to my account and cant.,beneficiary_not_allowed
+150,I did not make a direct debit payment as listed on my app,direct_debit_payment_not_recognised
+151,I would like to exchange currency  What types are there?,exchange_via_app
+152,Your company is lame. Shut down all my account services right now.,terminate_account
+153,My card won't physically work.,card_not_working
+154,My actual card isn't functioning.,card_not_working
+155,My card information seems to have been stolen! I don't know where these transactions came from and I've never even been to the city where they were made. I need my card blocked ASAP so this person can't keep using my card.,compromised_card
+156,"Hey I want to buy some crypto but the app doesn't allow me to! What's the issue, I really want to exchange this",beneficiary_not_allowed
+157,Can you please explain why my beneficiary is not allowed?,beneficiary_not_allowed
+158,I am having trouble transferring money to a beneficiery.,beneficiary_not_allowed
+159,How can I change currency type?,exchange_via_app
+160,What should I do if I think someone is using my card without my permission?,compromised_card
+161,My transfer to a beneficiary did not go through.  Why?,beneficiary_not_allowed
+162,Currently my card is broken.,card_not_working
+163,There is a direct debit set up that I didn't create.,direct_debit_payment_not_recognised
+164,i tried to do a transfer to an account but it didn't work,beneficiary_not_allowed
+165,Can I transfer money to a beneficiery?,beneficiary_not_allowed
+166,I made a bank transfer but it doesn't seem to have gone through?,balance_not_updated_after_bank_transfer
+167,"With this app, will I be able to exchange currency?",exchange_via_app
+168,I could not transfer funds to a beneficiary; is there a problem with your software?,beneficiary_not_allowed
+169,Why couldn't I do a transfer to a beneficiary?,beneficiary_not_allowed
+170,"my card details could be stolen, as i didnt make these transactions",compromised_card
+171,I would like to cancel my account.,terminate_account
+172,The machine only paid me a hundred when I wanted 20,wrong_amount_of_cash_received
+173,Please help me regarding a direct debit in the app that I don't recognize.,direct_debit_payment_not_recognised
+174,I have some transactions on my account I did not make. Can you cancel my card and prevent further use.,compromised_card
+175,"Hi. About two hours ago I made a transfer from my bank which is in the UK, but I don't see it yet! Would you check what's going on with it, please?",balance_not_updated_after_bank_transfer
+176,For some reason I am unable to preform a transfer to a beneficiary.,beneficiary_not_allowed
+177,Where is the transfer to my account that I made?,balance_not_updated_after_bank_transfer
+178,I just made a transfer from France 2 days ago. It has not yet reached my bank. Is it possible it takes longer because it was an international transfer?,balance_not_updated_after_bank_transfer
+179,How do I exchange currencies using the app?,exchange_via_app
+180,I tried transferring to an account but it won't let me.,beneficiary_not_allowed
+181,What do I do if I think my card was improperly used?,compromised_card
+182,What is this direct debit I am seeing?,direct_debit_payment_not_recognised
+183,Why didn't my balance change after I transferred some money?,balance_not_updated_after_bank_transfer
+184,I am having problems with my physical card.,card_not_working
+185,My account balance has not updated to reflect my recent transfer.,balance_not_updated_after_bank_transfer
+186,Weird Direct Debit payment,direct_debit_payment_not_recognised
+187,What's the time frame normally for a UK account transfer? I just made one and it's not showing up anywhere. I want to be sure that everything is good.,balance_not_updated_after_bank_transfer
+188,Can i add a new currency to my account?,exchange_via_app
+189,How do I exchange my GBP to AUD?,exchange_via_app
+190,I am still waiting on my bank transfer,balance_not_updated_after_bank_transfer
+191,"Hi. A couple hours ago I make a transfer from my UK bank account, but it hasn't shown up. Please, would you see what the delay is?",balance_not_updated_after_bank_transfer
+192,Can I change to another currency?,exchange_via_app
+193,I tried to withdraw 50 pounds but it only gave me 30. Where is the rest of my money?,wrong_amount_of_cash_received
+194,Balance is not up to date.,balance_not_updated_after_bank_transfer
+195,Why cant I send money to a beneficiary?,beneficiary_not_allowed
+196,Can I convert currency with the app?,exchange_via_app
+197,"I just noticed that I supposedly made a payment to a seller a while back. The problem is, I don't recognize the seller. There must be a way to see who it is or track the payment. Can you do that, because I don't remember this transaction?",direct_debit_payment_not_recognised
+198,The ATM didn't give me the amount I asked for,wrong_amount_of_cash_received
+199,How can I exchange AUD for GBP?,exchange_via_app
+200,Please delete my account and personal information.,terminate_account
+201,I could not get the cash I wanted,wrong_amount_of_cash_received
+202,I did a bank transfer and my balance isn't current.,balance_not_updated_after_bank_transfer
+203,What are the steps to finishing up with this account?,terminate_account
+204,Tell me how I can exchange between different currency.,exchange_via_app
+205,I had cash transferred but the balance did not change.,balance_not_updated_after_bank_transfer
+206,I am so angry right now!  I went to the ATM and did not get the correct amount of money I chose to withdraw.  How could this happen?  I need my money and want to know how I can get it ASAP!,wrong_amount_of_cash_received
+207,"My card info was stolen, what do I do?",compromised_card
+208,I would like to dispute a payment I didnt make,direct_debit_payment_not_recognised
+209,There's a Direct Debit payment in my account that I didn't make,direct_debit_payment_not_recognised
+210,Please tell me why I am having problems transferring to a beneficiary.,beneficiary_not_allowed
+211,I only got $20 of the $100 that I attempted to withdraw.,wrong_amount_of_cash_received
+212,What's the process of changing from GBP to AUD?,exchange_via_app
+213,When does a UK transfer show up?,balance_not_updated_after_bank_transfer
+214,I see a charge for a direct debit that was not me.,direct_debit_payment_not_recognised
+215,How to exchange my currency,exchange_via_app
+216,Please tell me what this direct debit in my statement is,direct_debit_payment_not_recognised
+217,I didn't make this direct debit transaction,direct_debit_payment_not_recognised
+218,"for god sake, just delete my account i am sick of this",terminate_account
+219,The atm didn'y give me all the cash,wrong_amount_of_cash_received
+220,I want to exchange USD and GBP with the app,exchange_via_app
+221,What do I do if the ATM didn't give me the correct amount I withdrew? I pulled out 30 pounds and the ATM gave me 10 pounds.,wrong_amount_of_cash_received
+222,I don't like your company. Delete my account.,terminate_account
+223,I've tried my card a bunch of times and it never worked.,card_not_working
+224,What do I do about a debit on my account that I didn't make?,direct_debit_payment_not_recognised
+225,What is the amount of time transfers usually take from the UK? I had just completed a transfer and nothing seems to be showing up so I need to be sure things are alright.,balance_not_updated_after_bank_transfer
+226,Someone has taken my money and I don't know who,direct_debit_payment_not_recognised
+227,My cash withdrawal was short.,wrong_amount_of_cash_received
+228,Can I exchange from USD to GBP?,exchange_via_app
+229,The amount of cash i have received is not correct.,wrong_amount_of_cash_received
+230,I requested a higher amount for my cash withdrawal,wrong_amount_of_cash_received
+231,How do I go through the process of currency exchange?,exchange_via_app
+232,Help me delete my account.  I am not satisfied with the service.,terminate_account
+233,I did not get all the cash at ATM.,wrong_amount_of_cash_received
+234,I want to delete my account. I'm unhappy with the service you're providing.,terminate_account
+235,"Hi. I just withdrew cash from an ATM and received the wrong amount. However, my app shows the correct amount I withdrew. How do I get the rest of the cash?",wrong_amount_of_cash_received
+236,"About two days ago now, I made a transfer from France but it hasn't arrived yet. Is it possible that the international transfer just takes longer?",balance_not_updated_after_bank_transfer
+237,I think my child used my card while I wasn't home.,compromised_card
+238,why did my account decline a incoming transfer,beneficiary_not_allowed
+239,What steps do I need to take to close my account?,terminate_account
+240,Is it possible to dispute a debit payment from a couple of months ago.,direct_debit_payment_not_recognised
+241,Balance hasn't been updated following a bank transfer,balance_not_updated_after_bank_transfer
+242,"The transactions showing up are strange, I think my card was used without me knowing.",compromised_card
+243,The ATM shows a withdraw of the amount of money I requested but I didn't revieve that amount in cash.,wrong_amount_of_cash_received
+244,"I asked for $40 and I only received $20, what happened?",wrong_amount_of_cash_received
+245,"Could you please check one of my transfer which i made few hours ago from my UK bank account, as its not showing yet.",balance_not_updated_after_bank_transfer
+246,My card doesn't work.,card_not_working
+247,Hello. Can you help figure out why the recent transfer from my UK bank account isn't showing up?,balance_not_updated_after_bank_transfer
+248,What do I do?  My card is broken.,card_not_working
+249,How can I resolve a problem where my card won't go through at all?,card_not_working
+250,I broke my card,card_not_working
+251,"I got less than what i asked for in the ATM, why?",wrong_amount_of_cash_received
+252,"your company is awful, i would like to delete my account please",terminate_account
+253,Help!  In the app there is a direct debit that I don't remember.,direct_debit_payment_not_recognised
+254,I hate this company! Can you delete my account?,terminate_account
+255,I did a transfer to my account but it doesn't show up,balance_not_updated_after_bank_transfer
+256,Where do I go to terminate my account?,terminate_account
+257,Is my card frozen?,card_not_working
+258,There is something wrong with my card. Tried to use it a few times today in different places and it just didn't work. The transactions I tried to make were really small so not sure what's going on,card_not_working
+259,My cash received does not match what has been requested,wrong_amount_of_cash_received
+260,Why wasn't I able to transfer to another account?,beneficiary_not_allowed
+261,I want to close my account & I will never do business with you again.,terminate_account
+262,I think someone got my card details and used it because there are transactions i don't recognize. What do I do now?,compromised_card
+263,"I don't know what's wrong with my card, but it has not worked at multiple places today.",card_not_working
+264,A transfer was not allowed to an account.,beneficiary_not_allowed
+265,I am seeing a direct debit I wasn't aware of.,direct_debit_payment_not_recognised
+266,Can you  tell me how to get AUD not GBP?,exchange_via_app
+267,Please help my find out why there is an odd direct debit in my records.,direct_debit_payment_not_recognised
+268,Can I exchange currencies usign this app?,exchange_via_app
+269,I did not ask for the amount of cash that I received.,wrong_amount_of_cash_received
+270,The ATM gave me less cash than I requested,wrong_amount_of_cash_received
+271,I am sick of this damn company and want to close out my account.,terminate_account
+272,The transfer to my beneficiary has not gone through,beneficiary_not_allowed
+273,When will my transfer be available in my account.,balance_not_updated_after_bank_transfer
+274,Why didn't I get the amount I requested at the ATM?,wrong_amount_of_cash_received
+275,I have an unauthorized direct debit on my account,direct_debit_payment_not_recognised
+276,This company is terrible! Can you delete my account?,terminate_account
+277,Am I allowed to transfer money to a beneficiary?,beneficiary_not_allowed
+278,I don't see any change in my balance.,balance_not_updated_after_bank_transfer
+279,Can you please disable my current account.,terminate_account
+280,How would I use my money in a different country?,exchange_via_app
+281,"This company is bad, please delete my account.",terminate_account
+282,help my money isnt showing up,balance_not_updated_after_bank_transfer
+283,I need to cancel a transaction on my debit card.,direct_debit_payment_not_recognised
+284,I am wondering about a transfer from a different country that doesn't show up yet?,balance_not_updated_after_bank_transfer
+285,There's a debit on my account that I didn't do.,direct_debit_payment_not_recognised
+286,How do I exchange USD to GBP?,exchange_via_app
+287,"I tried to take out cash but the amount isn't right, so what do I do?",wrong_amount_of_cash_received
