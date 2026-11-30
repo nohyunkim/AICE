@@ -1,0 +1,278 @@
+id,text,intent
+1,What is the current exchange rate?,exchange_rate
+2,Why hasn't my friend received the transaction?,transfer_not_received_by_recipient
+3,why do your exchange rates change,exchange_rate
+4,How long do money transfers take? My friend really needs the money i sent a couple of hours ago but it's not there yet.,transfer_not_received_by_recipient
+5,I ordered a card and would like to know how to track the delivery progress of it.,card_arrival
+6,Is there tracking info available?,card_arrival
+7,I believe i was charged for making a withdrawal after i went grocery shopping. Are you guys charging for this now?,cash_withdrawal_charge
+8,I do not know where the transaction is.,transfer_not_received_by_recipient
+9,"This is not right, I was told I could take out cash at the ATM for free?",cash_withdrawal_charge
+10,"I was told that withdrawing cash from the ATM is free, but I'm charged a fee. Why is this?",cash_withdrawal_charge
+11,Show me how to activate my card,activate_my_card
+12,I need help with activating my card,activate_my_card
+13,Guide me on how to unblock my PIN,pin_blocked
+14,Why hasn't my transaction completed?,transfer_not_received_by_recipient
+15,What is the expected delivery date for my card?,card_arrival
+16,I'm panicking!  I lost my card!  Help!,lost_or_stolen_card
+17,Help.  I have a stolen card!,lost_or_stolen_card
+18,Tell me what ATMs use this card.,atm_support
+19,I entered in the wrong PIN.  Please help me unlock my account.,pin_blocked
+20,Where is my card?,card_arrival
+21,How does the exchange rate work?,exchange_rate
+22,When I got cash I was charged an extra fee!  Explain!,cash_withdrawal_charge
+23,Is there a reason why my transaction is taking so long?,transfer_not_received_by_recipient
+24,"I have checked the account information several times to be sure that it is correct, but the in country transfer I did a few days ago still has not appeared! What is the hold up?",transfer_not_received_by_recipient
+25,What is the activation process on my new card?,activate_my_card
+26,How come I got to pay to get my money from the ATM?,transfer_not_received_by_recipient
+27,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.",transfer_not_received_by_recipient
+28,Is there a charge for getting cash?,cash_withdrawal_charge
+29,"With my new card, how may I activate it?",activate_my_card
+30,Is there a reason why a recipient might not see my money transaction,transfer_not_received_by_recipient
+31,Why is my PIN blocked?,pin_blocked
+32,Can I track the card that you sent me in the mail?,card_arrival
+33,What ATMs can I use my card?,atm_support
+34,What are the current exchange rates?,exchange_rate
+35,Which ATM's accept my card?,atm_support
+36,I am still awaiting the completion of the transaction.,transfer_not_received_by_recipient
+37,I would like to track the card you sent to me.,card_arrival
+38,How do the foreign exchange rates work?,exchange_rate
+39,Why did I get charged for withdrawing cash?,cash_withdrawal_charge
+40,Tell me what I need to do to activate my card.,activate_my_card
+41,Can I unblock my card using the app?,pin_blocked
+42,What is the procedure for activating this card?,activate_my_card
+43,Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.,cash_withdrawal_charge
+44,How are the exchange rates for transfers calculated?,exchange_rate
+45,"When exchanging, how much are the rates?",exchange_rate
+46,"Please, activate my card",activate_my_card
+47,I tried to send someone money but they haven't received it.,transfer_not_received_by_recipient
+48,What do I do if my PIN was blocked?,pin_blocked
+49,I'v exhausted all the of times I can try my PIN,pin_blocked
+50,I couldn't complete card activation.,activate_my_card
+51,My card hasn't arrived in the mail yet. I ordered it two weeks ago. What can I do?,card_arrival
+52,What method do you use for the exchange rate?,exchange_rate
+53,I need assistance to activate the card on my account.,activate_my_card
+54,How are foreign exchange rates determined?,exchange_rate
+55,My money transaction hasn't arrived.,transfer_not_received_by_recipient
+56,I was under the impression ATM cash withdrawals were free. Why was I suddenly charged for my most recent ATM transaction?,cash_withdrawal_charge
+57,"I withdrew money and got a fee, please explain",cash_withdrawal_charge
+58,"After putting in the wrong PIN too many times, I was blocked. Can you assist me in changing it?",pin_blocked
+59,How can I activate my new card? I didn't recieve any information with it about how to do so.,activate_my_card
+60,"How long does it take to activate the card, as it does not look like its working?",activate_my_card
+61,My card was taken from me,card_arrival
+62,My card was stolen. What do I need to do?,lost_or_stolen_card
+63,"My card got blocked, how do I reset?",pin_blocked
+64,"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!",cash_withdrawal_charge
+65,I lost my card n need a new one.,lost_or_stolen_card
+66,"The day before yesterday, I performed a transfer which was within this country. It still hasn't gone through. Can you check on that? The account number is definitely correct, as I've checked and double checked.",transfer_not_received_by_recipient
+67,Can I use this card at any ATM?,atm_support
+68,Is there a reason my new card hasn't arrived yet?,card_arrival
+69,Could you please activate my card,activate_my_card
+70,Why did I have to pay a fee when I got cash?,cash_withdrawal_charge
+71,How do you do exchanges?,exchange_rate
+72,"I received my new card, how is it activated?",activate_my_card
+73,My card has been stolen what do I do?,lost_or_stolen_card
+74,What is the fee for a cash withdrawal?,cash_withdrawal_charge
+75,My card got stolen!,lost_or_stolen_card
+76,I transferred some money to my mom 2 days ago and she has not received it. I double checked the information and it looks right. Can you help me?,transfer_not_received_by_recipient
+77,Why is there a fee for cash withdrawal?,cash_withdrawal_charge
+78,How do I deal with a blocked PIN?,pin_blocked
+79,I have been charged a fee for getting cash,cash_withdrawal_charge
+80,how to track the card you sent,card_arrival
+81,I still haven't received my card in the mail,card_arrival
+82,I am locked out from entering my pin.,pin_blocked
+83,Why hasn't the transaction I did to my friend arrived yet?,transfer_not_received_by_recipient
+84,I thought it was free to make a withdrawal. So how much does it cost now?,cash_withdrawal_charge
+85,Where can I withdraw money from?,atm_support
+86,Which ATMs accept this circuit board ?,atm_support
+87,How can I activate the new card i got?,activate_my_card
+88,Can you tell me the ATMs I can use with my card?,atm_support
+89,How can I unlock my pin from too many tries?,pin_blocked
+90,I would like to get help from someone with activating my card.,activate_my_card
+91,"I was blocked by using the wrong pin too many times, can you help me?",pin_blocked
+92,What ATMs can I use my card at?,atm_support
+93,Help! I forgot my PIN and have been locked out of using my card.,pin_blocked
+94,"What's go on, where is my new card?",card_arrival
+95,"I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",transfer_not_received_by_recipient
+96,can you share card tracking number?,card_arrival
+97,I need to know what foreign exchange rate I can get.,exchange_rate
+98,Where is the closest ATM to me?,atm_support
+99,Can you unlock my pin? I think I entered the wrong pin too many times.,pin_blocked
+100,Was there a number to track that I could get?,card_arrival
+101,I just sent money but the person I sent it to doesn't see it. What happened?,transfer_not_received_by_recipient
+102,What is your opinion on the exchange rate?,exchange_rate
+103,I sent money to a person and they haven't received the payment yet.,transfer_not_received_by_recipient
+104,Can you explain your exchange rate policy to me?,exchange_rate
+105,Can you tell me your exchange rates?,exchange_rate
+106,What is needed to activate my card?,activate_my_card
+107,Why am I being charge a fee when using an ATM?,cash_withdrawal_charge
+108,How's the exchange rate looking right now?,exchange_rate
+109,"
+Which ATMs accept this card?",atm_support
+110,I need to withdraw money. Where can I do that?,atm_support
+111,Will I be charged for a cash withdrawal?,cash_withdrawal_charge
+112,why hasnt my card come in yet?,card_arrival
+113,Where can I activate my card?,activate_my_card
+114,I transferred some money to a friend of mine who urgently needs some money right now. How long will it take to get to her?,transfer_not_received_by_recipient
+115,How do I get my card active?,activate_my_card
+116,Why was I charged a fee for withdrawing money off my card?,cash_withdrawal_charge
+117,What do I do if I forgot my PIN?,pin_blocked
+118,I got my new card where do I go to activate it?,activate_my_card
+119,I seem to have lost my card.,lost_or_stolen_card
+120,Where can I find the exchange rate for my transfer?,exchange_rate
+121,I cannot use my PIN.,pin_blocked
+122,How long will a transaction to a friend take?,transfer_not_received_by_recipient
+123,Where is my new card if I haven't received it yet?,card_arrival
+124,"I was charged a fee when withdrawing cash, can you explain why?",cash_withdrawal_charge
+125,I can't find my card! Can you help?,lost_or_stolen_card
+126,Today I noticed a charge for an ATM withdrawal on my account. Can you please fix this? It's supposed to be no charge.,cash_withdrawal_charge
+127,What steps do I have to go through in order to activate my new card?,activate_my_card
+128,I have not received the completed transaction.,transfer_not_received_by_recipient
+129,Do all ATMs accept this card?,atm_support
+130,My bags were stolen. I need a new card but need to cancel the stolen one.,lost_or_stolen_card
+131,I know I'm getting a new card but would like know when I can expect to receive it.,card_arrival
+132,How do I make my PIN work again?,pin_blocked
+133,Why was there a fee on my cash withdrawal?,cash_withdrawal_charge
+134,"My PIN is unlocked, what do I do?",pin_blocked
+135,WHY IS THERE AN EXTRA FEE FOR USING THE ATM??!!!,cash_withdrawal_charge
+136,I tried activation my card and it didn't employment,activate_my_card
+137,What are Interbanks current exchange rates?,exchange_rate
+138,"i need help, i lost my card",lost_or_stolen_card
+139,Can you tell me why I was charged extra when I withdrew money?,cash_withdrawal_charge
+140,i cannot seem to activate card,activate_my_card
+141,How can I activate my card>,activate_my_card
+142,I think my card was stolen.,lost_or_stolen_card
+143,"The activation process did not work, please help?",activate_my_card
+144,My card is not able to be activated how do I get it to work?,activate_my_card
+145,How do I track the card you sent to me?,card_arrival
+146,It looks like I was charged a withdrawal fee for going to my ATM. Why is that because I haven't been charged previously for doing so?,cash_withdrawal_charge
+147,What can I do if my card still hasn't arrived after 2 weeks?,card_arrival
+148,"I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",cash_withdrawal_charge
+149,How can I find the nearest ATM?,atm_support
+150,what are exchange rates based on,exchange_rate
+151,I am having an issue with an in country transfer I did a few days ago. It has yet to appear in my account. I have checked to be sure that all account information is correct multiple times. What is taking the transfer so long?,transfer_not_received_by_recipient
+152,"I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",card_arrival
+153,I need more assistance with how to activate my card.,activate_my_card
+154,When will I recieve my new card?,card_arrival
+155,My new card hasn't came in.,card_arrival
+156,Where is the transfer I started?,transfer_not_received_by_recipient
+157,How long will it take for my transfer to arrive?,transfer_not_received_by_recipient
+158,"How long does it typically take a transfer to go through?  I sent some money to a friend earlier today, and she really needs it.  It still is a pending transfer, even though I sent it a few hours ago.",transfer_not_received_by_recipient
+159,Am I able to track the card that was just sent to me?,card_arrival
+160,I made a transfer and they haven't received the money I sent them.,transfer_not_received_by_recipient
+161,"If you to to account, hit activate, and follow the instructions, you can activate it in just a few seconds.",activate_my_card
+162,Will any ATM's decline my card?,atm_support
+163,How can I unblock a blocked pin number for my account?,pin_blocked
+164,"I did not get my card yet, is it lost?",card_arrival
+165,I need to order a new card as my other one was stolen.,lost_or_stolen_card
+166,Do you know the rate of exchange?,exchange_rate
+167,My PIN was entered wrong and now I am blocked.  Please unblock.,pin_blocked
+168,How many miles away is the ATM?,atm_support
+169,How can I check on the status of my new card?,card_arrival
+170,Do you know if there is a tracking number for the new card you sent me?,card_arrival
+171,How can I the person see my money transaction?,transfer_not_received_by_recipient
+172,"I sent a payment, but the person I sent it to says they don't have it",transfer_not_received_by_recipient
+173,I made a transfer the day before yesterday within this country. It is still not showing up at all. I have double-checked and the account number is certainly right. I've actually type this multiple times. can you look into what is going on here?,transfer_not_received_by_recipient
+174,I am still waiting for a transaction to be completed,transfer_not_received_by_recipient
+175,Does the card you sent have a way to track to it?,card_arrival
+176,Can you unblock my account?  I entered the PIN wrong.,pin_blocked
+177,I entered the wrong pin too many times and now I am blocked.  Help me unblock!,pin_blocked
+178,still waiting on that card,card_arrival
+179,How do I activate my card so I can start using it?,activate_my_card
+180,when does the rate get determined,exchange_rate
+181,Why is the transaction to my friend still pending?,transfer_not_received_by_recipient
+182,Why was I charged when taking out money?,cash_withdrawal_charge
+183,My new card needs activating.,activate_my_card
+184,"I'm still waiting for delivery of my new card, why is it taking so long?",card_arrival
+185,What would II do if I wanted to activate my new card,activate_my_card
+186,I can't figure out how to unblock my pin number. Can you help me?,pin_blocked
+187,I need to report a stolen card,lost_or_stolen_card
+188,is there a charge on withdrawals?,cash_withdrawal_charge
+189,I was charged a fee with my cash withdrawal that I shouldn't have been charged.,cash_withdrawal_charge
+190,I didn't realize that there were any fees for withdrawing money from my account--this has never happened to me before.  What exactly are the fees?,cash_withdrawal_charge
+191,What locations allow me to withdraw money?,atm_support
+192,Is the closest ATM to me within 2 miles?,atm_support
+193,Can you please tell me where my card is? I ordered it 2 weeks ago!,card_arrival
+194,My card was stolen,lost_or_stolen_card
+195,How do I deactivate a stolen card?,lost_or_stolen_card
+196,"help, lost my card",lost_or_stolen_card
+197,I used my pin too many times.,pin_blocked
+198,Is the exchange rate current?,exchange_rate
+199,transaction failed?,transfer_not_received_by_recipient
+200,Where is the nearest Mastercard ATM?,atm_support
+201,Why was my account charged for using an ATM?,cash_withdrawal_charge
+202,I want to know your exchange rates.,exchange_rate
+203,What are the steps that I need to take to activate a new card?,activate_my_card
+204,From where are you getting your exchange rates?,exchange_rate
+205,Is there a cash withdrawal fee? Because I just got charged?,cash_withdrawal_charge
+206,What's the tracking on the card you sent?,card_arrival
+207,I ordered a card and I still haven't received it. It's been two weeks. What can I do?,card_arrival
+208,I don't understand why I was charged extra for withdrawing money?,cash_withdrawal_charge
+209,What is the extra fee I was charged when using an ATM?,cash_withdrawal_charge
+210,what is this extra charge for a withdrawal?,cash_withdrawal_charge
+211,i need to know about exchange rates,exchange_rate
+212,Still waiting for transfer to be completed.,transfer_not_received_by_recipient
+213,Will I have to wait much longer for my new card to arrive?,card_arrival
+214,When will my funds transfer?,transfer_not_received_by_recipient
+215,Recipient has not received the money,transfer_not_received_by_recipient
+216,Have you sent out my card yet?,card_arrival
+217,What do I do if the bank machine won't accept my PIN attempts anymore?,pin_blocked
+218,Where can I find an ATM?,atm_support
+219,I'm trying to figure out the current exchange rate.,exchange_rate
+220,Are there ATM fees?,cash_withdrawal_charge
+221,"Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",lost_or_stolen_card
+222,Tell me how to go about activating my new card?,activate_my_card
+223,"I was charged extra when I made a cash withdraw, why?",cash_withdrawal_charge
+224,A transaction to a friend still hasn't shown up.,transfer_not_received_by_recipient
+225,How long do transfers typically take? Is there a way of speeding the process up? My friend needs the money I sent her desperately.,transfer_not_received_by_recipient
+226,I believe my credit card was stolen.,lost_or_stolen_card
+227,I need info on activating my card?,activate_my_card
+228,What do I have to do to get my PIN unblocked?,pin_blocked
+229,When did you send me my new card?,card_arrival
+230,What should I do if I have used all of my PIN tries?,pin_blocked
+231,Someone took my card without permission,lost_or_stolen_card
+232,What type of ATMs accept this card?,atm_support
+233,can you assist me in activating my card?,activate_my_card
+234,How do I go about unlocking a pin?,pin_blocked
+235,I want to start using my card.,activate_my_card
+236,"Hi, I am calling about a recent transaction that has happened on my account.  I recently went to the ATM, and tried to make a withdrawal on my account.  I just happened to check my transaction slip and noticed a fee for my withdrawal.  How can I resolve this, I didn't know fees were charged for this type of action.",cash_withdrawal_charge
+237,My card is lost! What can I do?,lost_or_stolen_card
+238,How is the exchange rate calculated?,exchange_rate
+239,A percentage fee was charged to my withdrawal.,cash_withdrawal_charge
+240,I would like to know what your exchange rates are.,exchange_rate
+241,My card activation attempt failed.,activate_my_card
+242,"The ATM charged me an extra fee, Why?",cash_withdrawal_charge
+243,Is a tracking number available for the card that was just sent?,card_arrival
+244,I still don't have my card after 2 weeks.  What should I do?,card_arrival
+245,What kind of ATMs would this card be accepted at?,atm_support
+246,Can you tell me the foreign exchange rate?,exchange_rate
+247,Will my money be of equal value when I travel abroad?,exchange_rate
+248,Why hasn't arrived yet a transaction I did to my friend?,transfer_not_received_by_recipient
+249,How long do I have  to wait for my transaction to be completed?,transfer_not_received_by_recipient
+250,Will I get a curreng foreign exchange rate?,exchange_rate
+251,"Do you charge for cash withdrawals?  I want to get my hands on my own money and you appear to be charging me for the pleasure! Why is this, you'd never get this with my high street bank!",cash_withdrawal_charge
+252,What identification is required to activate my card?,activate_my_card
+253,At what ATMS am I able to use the card?,atm_support
+254,I need help activating my new card.,activate_my_card
+255,"I believe my card has been stolen, what can I do about this situation? It's urgent.",lost_or_stolen_card
+256,Is there a reason my new card hasn't arrived?,card_arrival
+257,Where can I view my PIN?,pin_blocked
+258,I have a friend who needs money as soon as possibly. If I were to transfer it how long will it take to get to her?,transfer_not_received_by_recipient
+259,How are your exchange rates calculated?,exchange_rate
+260,What happens when I money transaction doesn't show up on the receiving side?,transfer_not_received_by_recipient
+261,"i accidentally entered in my retailers information, what should i do next",pin_blocked
+262,I can't find my card and think it may have been stolen.,lost_or_stolen_card
+263,how do I know where I can get money withdrawn?,atm_support
+264,"I ordered a card a week ago, and it's still not here. What do I do?",card_arrival
+265,I forgot what my pin number is and now am blocked can you help me get in?,pin_blocked
+266,Is my card lost? I am still waiting for it to be delivered.,card_arrival
+267,Where are the Mastercard ATMs?,atm_support
+268,My card is missing.  Please help.,lost_or_stolen_card
+269,I put the wrong pin too many times and now it is blocked. Can you help me unblock it?,pin_blocked
+270,I got a strange fee when I used the ATM.,cash_withdrawal_charge
+271,Do you charge for making a withdrawal? I took some money out of my account earlier and I was charged for this.,cash_withdrawal_charge
+272,When will my card be activated?,activate_my_card
+273,Make me understand why I am charged an extra fee when I use the ATM.,cash_withdrawal_charge
+274,Please help me with the activation of the new card.,activate_my_card
+275,Is there places where I can't withdraw money?,atm_support
+276,What do I do if I completed a money transfer but the recipient hasn't received it?,transfer_not_received_by_recipient
