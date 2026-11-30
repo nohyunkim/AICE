@@ -1,0 +1,292 @@
+id,text,intent
+1,Explain how to verify my identity?,verify_my_identity
+2,I don't know why my card payment did not work,declined_card_payment
+3,Can I change my PIN?,change_pin
+4,the transfer went through but now it has been pending for quite a while. i need this to go through already,pending_transfer
+5,How will I know my pin number?,get_physical_card
+6,"Hi, As suggested by you, i have asked the seller to initiate the refund, it has been a week and i haven't received my money. Please advise.",refund_not_showing_up
+7,"How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",pending_transfer
+8,"I am getting charged fees on some payments.  Please help me understand, where are these fees disclosed?",card_payment_fee_charged
+9,is my card PIN saved in the app,get_physical_card
+10,Do cash machines let me change my pin?,change_pin
+11,Why isn't my pending transfer finished?,pending_transfer
+12,"I'm expecting a large refund from a store I returned merchandise to recently.  They say they have sent the money but I don't see it in my account, can you help.",refund_not_showing_up
+13,Tell me what ATMs allow me to change my PIN.,change_pin
+14,Why isn't a recent refund on my statement?,refund_not_showing_up
+15,Why does it cost more to pay with my card?,card_payment_fee_charged
+16,What all am I required to show for the identity check?,verify_my_identity
+17,What works for identity verification?,verify_my_identity
+18,What is going on with it saying my card payment was declined?,declined_card_payment
+19,My transfer hasn't appeared yet,pending_transfer
+20,Where can I find my card PIN?,get_physical_card
+21,My transfer says pending. What does that mean?,pending_transfer
+22,My refund has not shown up on my statement.,refund_not_showing_up
+23,My payment has been declined several times.  Can you help me?,declined_card_payment
+24,How will I receive my PIN?,get_physical_card
+25,"There are multiple instances where you added a fee to the payment, as well as some where you didn't. Do you have an outline of when a fee will be added?",card_payment_fee_charged
+26,How do you check my identity?,verify_my_identity
+27,What forms of ID work for verification?,verify_my_identity
+28,"my card was refused, why?",declined_card_payment
+29,I am awaiting my refund,refund_not_showing_up
+30,Can you tell me where  can change my PIN?,change_pin
+31,What is this extra fee?,card_payment_fee_charged
+32,Why was my top-up rejected?,top_up_failed
+33,"I see I was charged extra when I used the card.  I am not sure why, please tell me why.",card_payment_fee_charged
+34,They said I would get a refund but I don't see it on my statement.,refund_not_showing_up
+35,A fee came along with me paying with card,card_payment_fee_charged
+36,I made a card payment and a fee is showing up?,card_payment_fee_charged
+37,"I just topped up, and the app denied it.",top_up_failed
+38,Why is this fee being charged to me after using my card?,card_payment_fee_charged
+39,Explain the extra fee on my card when paying.,card_payment_fee_charged
+40,Change my pin?,change_pin
+41,Where is the refund on my statement?,refund_not_showing_up
+42,How can you assist on verifying my identity?,verify_my_identity
+43,I paid with card and I was charged a fee,card_payment_fee_charged
+44,How might  I change my PIN?,change_pin
+45,Changing my PIN,change_pin
+46,My statement does not reflect that a refund has been issued,refund_not_showing_up
+47,"For the identity check, do I need any kind of documentation?",verify_my_identity
+48,I want to change my PIN - do I need to be in a bank?,change_pin
+49,Let me know when you charge extra for payments please. I just checked the app earlier when I saw that there was an additional fee on one of the payments that I wasn't warned about before.,card_payment_fee_charged
+50,"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",pending_transfer
+51,do i need to wait to get my card before getting a pin,get_physical_card
+52,Why has my card been declined?,declined_card_payment
+53,"I show another charge on my card from when I used it, why?",card_payment_fee_charged
+54,Why am I charged a fee when using my debit or credit card?,card_payment_fee_charged
+55,Reason for my card to decline,declined_card_payment
+56,"I did what you told me earlier and contacted the seller for a refund directly, but nothing is happening! It's been a week and I still haven't got anything. Please just give me back my money",refund_not_showing_up
+57,Do I have to go into the bank to change my PIN?,change_pin
+58,Why am I being declined?,declined_card_payment
+59,What's my pin number?,get_physical_card
+60,I asked for a refund but its not here yet,refund_not_showing_up
+61,How can I check to see if my top-up worked?,top_up_failed
+62,I am yet to receive my pin.,get_physical_card
+63,What documents do I need to get together to verify my identity?,verify_my_identity
+64,How do I avoid getting charged a fee on my card?,card_payment_fee_charged
+65,About this card PIN?,get_physical_card
+66,How do I change my card PIN?,change_pin
+67,I think my top-up has failed.,top_up_failed
+68,Can you tell me why my card payment did not work?,declined_card_payment
+69,Why did I have to pay extra because I paid with card?,card_payment_fee_charged
+70,"Hi, Today i have tried to make payment by my new card, but payment got declined many times. I am very disappointed, please look into this.",declined_card_payment
+71,"I was just shopping and my payment was declined in a store!  It was very embarrassing, what is going on and when will it be fixed?",declined_card_payment
+72,For the first time I got a fee on my account. How do I know when you charge these fees?,card_payment_fee_charged
+73,"I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?",pending_transfer
+74,My transfer is still coming up as pending.,pending_transfer
+75,How much longer do I have to wait until my transaction is complete? I transferred money to another country many hours ago and the transaction is still pending.,pending_transfer
+76,I need a new PIN.,change_pin
+77,Where can I find my PIN?,get_physical_card
+78,The refund on my account hasn't shown up,refund_not_showing_up
+79,My credit card did not go through. Can you see if it has insufficient funds?,top_up_failed
+80,My top up has failed,top_up_failed
+81,Why am I being charged a hidden fee?,card_payment_fee_charged
+82,How did my top-up fail?,top_up_failed
+83,Can I change my in at all ATM's?,change_pin
+84,Show me how to verify my identity?,verify_my_identity
+85,Why and I being charged this fee?,card_payment_fee_charged
+86,Could you please recommend what I should do if my card keeps getting declined?  I planned to top-up today but I am unable to get it to work.  I need a fast solution to this problem.,top_up_failed
+87,what is this extra charge with my purchase?,card_payment_fee_charged
+88,I have not received my pin yet,get_physical_card
+89,How can I prove I am me?,verify_my_identity
+90,I can't access my money. Is it because somethings wrong with the top-up? I set it up correctly.,top_up_failed
+91,I can't see all the refunds in my statement,refund_not_showing_up
+92,Am I able to change my PIN at any cash machines?,change_pin
+93,Tell me why my card payment was declined.,declined_card_payment
+94,"Why wasn't it obvious that you charge for payments? If you put the fees in an easy to read format, this could have been avoided.",card_payment_fee_charged
+95,I am missing a refund amount on my account.,refund_not_showing_up
+96,What are the reasons to be charged a fee on card payments?,card_payment_fee_charged
+97,I paid with my card and ended up being charged a fee.,card_payment_fee_charged
+98,What are the reasons why a card payment would be declined?,declined_card_payment
+99,What documents do you need to verify my identity?,verify_my_identity
+100,"My top-up hasn't gone through, what happened?",top_up_failed
+101,Seems like my top-up has failed,top_up_failed
+102,Still waiting on a refund.,refund_not_showing_up
+103,I should have a refund in my statement but I can't see it,refund_not_showing_up
+104,I use this card all the time so why did it get declined at the store today?,declined_card_payment
+105,"My top-up failed, WHY?",top_up_failed
+106,Can you find out why my credit card didn't process payment? It was declined for top up so what's the deal?,top_up_failed
+107,Can you deliver the PIN separately?,get_physical_card
+108,My statement has not shown my refund.,refund_not_showing_up
+109,Do you know the reason why my card payment was declined?,declined_card_payment
+110,There was a fee charged when I paid with my card.,card_payment_fee_charged
+111,Why has my payment been declined? I paid by card.,declined_card_payment
+112,"I don't see my refund money yet in my account. I asked the merchant a while ago for a refund, so I don't know what's taking so long.  Can you look into it and see if the money is there, just not in my account yet?",refund_not_showing_up
+113,I can't see a refund for a return I completed recently.,refund_not_showing_up
+114,Paying in card resulted in a fee,card_payment_fee_charged
+115,"Please help me in this, as i was unable to make any payment by my new card,  it was getting declined repeatedly. I am not very happy with this incident.",declined_card_payment
+116,When will my transfer move from pending to confirmed?,pending_transfer
+117,"Why, when paying with the card, was I charged an extra fee?",card_payment_fee_charged
+118,My money transfer has not yet occurred,pending_transfer
+119,"
+Do I need to go to a physical bank to change my PIN?",change_pin
+120,Hello! I randomly got charged an extra fee today as i was shopping online and i have no idea why! Are there extra fees for card payments? Or am i missing something here?,card_payment_fee_charged
+121,What can I use to verify my identify?,verify_my_identity
+122,What do you require for identification verification?,verify_my_identity
+123,I paid with card and was charged a fee that shouldn't be there!,card_payment_fee_charged
+124,"As advised by you, i requested seller to refund my money. A week has passed but i haven't got any update from seller. Please track the refund with the seller.",refund_not_showing_up
+125,I still haven't seen a refund on my account,refund_not_showing_up
+126,I could not get the top-up to go through,top_up_failed
+127,"I desperately need to top-up my card, so why is it being declined? Can you solve this for me? I need to use my card immediately!",top_up_failed
+128,Please tell me how I verify my identity.,verify_my_identity
+129,do i need a pin,get_physical_card
+130,How come I have pending transfers?,pending_transfer
+131,The refund isn't appearing in my account,refund_not_showing_up
+132,I am missing my refund.,refund_not_showing_up
+133,"I need to add more funds to my card today because it keeps being declined, and I need to use it immediately. Can you fix this or tell me alternatives?",top_up_failed
+134,Is it possible for me to change my PIN number?,change_pin
+135,I want to choose a new PIN.,change_pin
+136,Why is the transfer still pending?  Can I do something?,pending_transfer
+137,I have a top up that didn't go through.  Why?,top_up_failed
+138,I have been charged a fee for paying with card,card_payment_fee_charged
+139,"My refund has not arrived, and I am unsure why. Who do I contact?",refund_not_showing_up
+140,Top up keeps failing,top_up_failed
+141,What are all of the different steps for identity checks?,verify_my_identity
+142,I tried to top up my account and it didn't work,top_up_failed
+143,how to get card pin?,get_physical_card
+144,Why is there a pending time on my transfer?,pending_transfer
+145,Why has my top-up not worked?,top_up_failed
+146,A transfer to my account shows as still pending and I wanted to know how long it is suppose to take to clear.,pending_transfer
+147,Why was the price higher when I paid with my card?,card_payment_fee_charged
+148,Why didn;t my payment work,declined_card_payment
+149,Is the PIN separately delivered?,get_physical_card
+150,I topped up my account but the app failed to process it.,top_up_failed
+151,My top up isnt working,top_up_failed
+152,I really need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or let me know if you have any alternatives,top_up_failed
+153,"I could not get a top-up to work, why?",top_up_failed
+154,Do you know why my card payment did not work?,declined_card_payment
+155,Why would you decline my card?,declined_card_payment
+156,Is there a  way to  get around fees,card_payment_fee_charged
+157,My top up was denied,top_up_failed
+158,What all is needed for the identity verification?,verify_my_identity
+159,What forms of ID should I use for verification?,verify_my_identity
+160,My card wasn't working in a shop,declined_card_payment
+161,How do I change my PIN abroad?,change_pin
+162,"I think someone saw my PIN and I am on vacation in Spain, can I change it locally at an ATM?",change_pin
+163,"I was suppose to be getting a refund for something I purchased a while ago, but It still hasnt been applied to my account. When will I get my money back?",refund_not_showing_up
+164,The refund doesn't show in my account,refund_not_showing_up
+165,I really need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or try an alternative,top_up_failed
+166,My card payment doesn't work.,declined_card_payment
+167,Will my transfer be done soon?,pending_transfer
+168,How do I prove I am who I am?,verify_my_identity
+169,"I am in Austria right now. I need to change my PIN ASAP, so can I still do this from here?",change_pin
+170,Why do you keep declining my payment? I tried several times already with this card and it is just not working.,declined_card_payment
+171,Why would a card payment be declined?,declined_card_payment
+172,What is the reason my payment was not accepted?,declined_card_payment
+173,I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?,pending_transfer
+174,Can I get a new pin number at any ATM using my card?,get_physical_card
+175,I can not find my card pin.,get_physical_card
+176,I didn't get a PIN yet. What gives?,get_physical_card
+177,I have an outgoing transaction,pending_transfer
+178,I had to pay a fee when buying items with my card.,card_payment_fee_charged
+179,"I'm hoping you can answer my question about a pending transfer that I've had for a while now.  I know that all of the account details are correct, so why is it taking so long to go through?",pending_transfer
+180,I am still waiting for a money transfer to appear.,pending_transfer
+181,"I have enough money in my account, so why is my card being declined?",declined_card_payment
+182,I have an outgoing transfer,pending_transfer
+183,I was unaware of the additional charge that was added onto my previous payment. A notification of extra charges would be appreciated in the future.,card_payment_fee_charged
+184,Where can I change my PIN?,change_pin
+185,"I made a big purchase that I regretted and cancelled, the merchant said that my refund was submitted. Can you confirm to me that all of my money was truly returned to me?",refund_not_showing_up
+186,"I paid with my card and got charged an extra fee, what's up with that?",card_payment_fee_charged
+187,"Hi, Last week I have contacted the seller for a refund as directed by you, but i have not received the money yet. Please look into this issue with seller and help me in getting the refund.",refund_not_showing_up
+188,Please explain why the transfers shows up as pending?,pending_transfer
+189,I don't see a refund in my account.,refund_not_showing_up
+190,Why do you keep declining my payment?I tried several times already with this card and it is just not working.,declined_card_payment
+191,I NEED HELP WITH MY CARD!!!!! please. It keeps getting declined when I try to use it. I have tried a few times to use it and it keeps getting rejected. I have no idea why.,declined_card_payment
+192,How can I change my Tholepin ?,change_pin
+193,Is PIN delivered separately?,get_physical_card
+194,"My latest payment was declined, I was told everything was back to working order. What happened?",declined_card_payment
+195,I'm not sure how to complete the identity checks process.,verify_my_identity
+196,I have no idea why my card payment did not work.,declined_card_payment
+197,Can I verify my identity online?,verify_my_identity
+198,I'm supposed to have a refund but it isn't there,refund_not_showing_up
+199,Why haven't I received a refund yet?,refund_not_showing_up
+200,My card did not go through in a shop,declined_card_payment
+201,"Please, I need your help as to whether or not you have money for a large refunded purchase I made. I requested it some time ago from the seller, but nothing is showing up.",refund_not_showing_up
+202,I have a pending money transfer,pending_transfer
+203,Top up did not work on the app.,top_up_failed
+204,How long will my transfer be pending?,pending_transfer
+205,I need information explaining why my top-up failed to go through,top_up_failed
+206,For some reason my card payment didn't work,declined_card_payment
+207,why do I need to show ID,verify_my_identity
+208,A refund is taking too long.,refund_not_showing_up
+209,tell me why I was charged more with my card?,card_payment_fee_charged
+210,"When getting my ID checked, what are the steps involved?",verify_my_identity
+211,How do I set my physical card PIN?,get_physical_card
+212,You advertise no fee when paying with a card then my statement shows a fee.,card_payment_fee_charged
+213,"If I'm getting my identity verified, what all do I need?",verify_my_identity
+214,What will I need to verify my identity,verify_my_identity
+215,What am I supposed to do if the funds haven't show up from a transfer completed this morning?,pending_transfer
+216,What are the steps I need to take to verify my identity?,verify_my_identity
+217,Can you tell me why my refund is not showing in my statement?,refund_not_showing_up
+218,I got charged for with a fee for paying with my card.,card_payment_fee_charged
+219,"Um, my top up didn't work",top_up_failed
+220,"Transfers may show up as pending for up to one day while they are processed by one of our payment processors. Then, they will depart for the beneficiary accounts. Please also double-check that you have entered the correct account details. SEPA transfers can take up to two business days, and SWIFT transfers can take up to five business days.",pending_transfer
+221,Let me know when I get charged extra for payments. I saw on the app a fee I wasn't forewarned about.,card_payment_fee_charged
+222,What is the cause that the transfer shows as pending?,pending_transfer
+223,Can I change my PIN abroad?,change_pin
+224,Problems with top up,top_up_failed
+225,I couldn't pay with card in a shop,declined_card_payment
+226,I keep checking my statements but no progress.I requested a refund but seems it's not reaching my account for some reason. Can you please help me get the money back from the seller for me,refund_not_showing_up
+227,In what ATM can I change my pin?,change_pin
+228,do I need anything for the identity check?,verify_my_identity
+229,"My payment has been declined, I thought this issue was fixed!",declined_card_payment
+230,Tell me about the card PIN?,get_physical_card
+231,A transfer is pending.,pending_transfer
+232,Your ATM pin can be changed at any VISA or MasterCard ATM with PIN services. Certain countries don't support ATM pin changes.,change_pin
+233,Help me set up a new PIN?,change_pin
+234,When will my transfer finish pending?,pending_transfer
+235,How long does it take for pending transfer transactions to post?,pending_transfer
+236,Where is the PIN for my card located?,get_physical_card
+237,Why do I have to pay extra for using my card?,card_payment_fee_charged
+238,How long do I wait for my PIN,get_physical_card
+239,what documentation do I need for the identity check?,verify_my_identity
+240,It looks like my top up didn't work.  Why?,top_up_failed
+241,My card was not accepted in a shop,declined_card_payment
+242,The refund isn't showing up on my account.,refund_not_showing_up
+243,I can't find the card PIN.,get_physical_card
+244,I had a decline on my card. Why?,declined_card_payment
+245,Is there a fee when you pay with your card?,card_payment_fee_charged
+246,At what ATM can I change my PIN?,change_pin
+247,Can you tell me why my transfer is pending still?,pending_transfer
+248,I can't see my refund on my account,refund_not_showing_up
+249,I have a trasnger that is pending and wondered about it.,pending_transfer
+250,What do I need for the identity check?,verify_my_identity
+251,"Help! I keep checking my account, but my refund is not showing. I requested that a seller refund my money a while back, but there is no money showing in my account. What can you do for me?",refund_not_showing_up
+252,May I change my PIN?,change_pin
+253,Where do I find my PIN for my new card?,get_physical_card
+254,I am not able to see the card PIN anywhere?,get_physical_card
+255,Why did I not get my refund yet?,refund_not_showing_up
+256,What's the time frame on EU transfers? I purchased something a couple of days ago but the seller hasn't received my payment.,pending_transfer
+257,"I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",declined_card_payment
+258,When I tried to pay in a store my card din't work,declined_card_payment
+259,My payment shows that it is pending will I be charged more money?,pending_transfer
+260,"I didn't think my country-to-country money transfer would take so long. It still says that it's pending so I re-checked all of the account information--everything seems right, so what's the deal?",pending_transfer
+261,My top up didn't go through,top_up_failed
+262,Can I change my PIN without going to a bank branch?,change_pin
+263,Where do I go to change my PIN?,change_pin
+264,Please tell me why I was charged additionally when I used the card.,card_payment_fee_charged
+265,Is going to a bank only way to change my PIN?,change_pin
+266,can i go into my app to find my pin,get_physical_card
+267,Can I change my PIN without being physically present?,change_pin
+268,Will I always be charged a fee for using my card?,card_payment_fee_charged
+269,I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?,declined_card_payment
+270,"i was supposed to get a refund but my balance hasn't changed, why not?",refund_not_showing_up
+271,"I have the funds, why can I not use my top-up?",top_up_failed
+272,I topped up but the app did not accept it.,top_up_failed
+273,Why was I charged for payments? You didn't warn me about additional fees.,card_payment_fee_charged
+274,When will I have access to my pin number?,get_physical_card
+275,"I don't know my PIN, how can I find that out?",get_physical_card
+276,Why did my credit card get declined for top up?,top_up_failed
+277,I cannot see the card PIN anywhere?,get_physical_card
+278,"Hi, My card is getting declined during top-up. As it urgent, could you please resolve this issue, or guide me with other alternatives if any.",top_up_failed
+279,Why was I charged an extra fee when paying with my card?,card_payment_fee_charged
+280,My top-up never worked,top_up_failed
+281,Card refund is not showing up in my statement.,refund_not_showing_up
+282,Why did I have to pay more when I do it with my card?,card_payment_fee_charged
+283,Pending transfer?,pending_transfer
+284,Why do you keep declining my payment?I tried several times with this card and it is just not working.,declined_card_payment
+285,What is this fee for card payment?,card_payment_fee_charged
+286,do the details of my profile have to match my documents,verify_my_identity
+287,I just got my new card but am not sure how to check its PIN.,change_pin
+288,Tell me why my transfer is pending.,pending_transfer
+289,I have not seen any changes in my account balance(s) after making a transfer.,pending_transfer
+290,What is the fee on my card payment?,card_payment_fee_charged
