@@ -1,0 +1,301 @@
+id,text,intent
+1,suggest some restaurants,restaurant_suggestion
+2,how many calories are in cake,calories
+3,is pepper a replacement for salt,ingredient_substitution
+4,book a reservation for 4 at outback steakhouse under the name dave,restaurant_reservation
+5,i want a good recipe that shows me how to bake chocolate chip cookies from scratch,recipe
+6,how are the reviews for la loconda,restaurant_reviews
+7,what's the nutrient make up of a plate of spaghetti,nutrition_info
+8,how long should i cook the steak for,cook_time
+9,what are the reviews like at minnis,restaurant_reviews
+10,where would you eat italian in chicago,restaurant_suggestion
+11,are there any negative reviews for wendy's,restaurant_reviews
+12,"in cleveland, are there any good places that serve clams",restaurant_suggestion
+13,get me a table for five at itta bena at three,restaurant_reservation
+14,suggest an italian meal for me,meal_suggestion
+15,how many calories are in a serving of deans french onion dip,calories
+16,the table should be reserved at 8pm at tropicana using martins name and it should be for 5 people,restaurant_reservation
+17,what ingredients go in potato skins,ingredients_list
+18,what ingredients are in sugar cookies,ingredients_list
+19,can you give me a french dinner suggestion,meal_suggestion
+20,what do you put in a tibetan omelette,ingredients_list
+21,find a recipe for german chocolate cake,recipe
+22,does brooklyn have good italian restaurants,restaurant_suggestion
+23,show me how to make tuna casserole please,recipe
+24,what are the best places to get shrimp in chicago,restaurant_suggestion
+25,pocki sticks has how many calories,calories
+26,tell me the ingredients for making tom yum,ingredients_list
+27,i need a blackberry pie recipe,recipe
+28,please allow me to swap salt for baking soda,ingredient_substitution
+29,"listen i need to get a reservation for , me and teresa at georgetown cafe on tuesday at 7:00 pm",restaurant_reservation
+30,what ingredients do i need for shrimp scampi,ingredients_list
+31,how long should i microwave hot pockets for,cook_time
+32,is there a barbecue restaurant around here,restaurant_suggestion
+33,find me a recipe for chili,recipe
+34,does boise have any good indian restaurants,restaurant_suggestion
+35,does boston restaurant have favorable reviews,restaurant_reviews
+36,what are some good ethiopian restaurants in queens,restaurant_suggestion
+37,can i modify the apples for grapes,ingredient_substitution
+38,give recommendations for thai food,meal_suggestion
+39,how much time does it take to boil an egg,cook_time
+40,where are the nutrition facts for cheerios,nutrition_info
+41,is it possible to use starch instead of flour,ingredient_substitution
+42,how good are the ratings for outback steakhouse,restaurant_reviews
+43,what's the pizza like around here,meal_suggestion
+44,how do you make dumplings,recipe
+45,how many calories are in mashed potatoes,calories
+46,can i use almond milk instead of rice milk,ingredient_substitution
+47,can you tell me how many calories are in cookies,calories
+48,suggest a meal from thailand please,meal_suggestion
+49,suggest a meal for me that comes from mexico,meal_suggestion
+50,do you know the calorie content of a strip of bacon,calories
+51,what's a good chili recipe,recipe
+52,give me a list of ingredients needed for pizza dough,ingredients_list
+53,"if i use applesauce instead of oil, will that mess it up",ingredient_substitution
+54,i would like to know how much fat is in tbsp of olive oil,nutrition_info
+55,is there a good website to teach me how to make sushi,recipe
+56,give me a list of places that serve the best wings in charlotte,restaurant_suggestion
+57,how is dim sum at legend,restaurant_reviews
+58,i need what ingredients for meatloaf,ingredients_list
+59,please list ingredients for broccoli cheddar soup,ingredients_list
+60,pull up some recommendations for places serving fish in maine,restaurant_suggestion
+61,can i make a reservation for 2 at state bird for 8:30,restaurant_reservation
+62,what are some good sushi restaurants in reno,restaurant_suggestion
+63,how long should i cook a glazed ham,cook_time
+64,how healthy is rice,nutrition_info
+65,can i use yogurt in place of sour cream,ingredient_substitution
+66,what's the amount of calories in an cream filled oatmeal cookie,calories
+67,can you show me the nutrition facts for grapes,nutrition_info
+68,i wanna swap salt for baking soda,ingredient_substitution
+69,will it still work if i use applesauce instead of oil,ingredient_substitution
+70,what are the reviews like for la camelia,restaurant_reviews
+71,is it ok to use oil spray instead of canola oil,ingredient_substitution
+72,whare the ingredients for the stir fry,ingredients_list
+73,does ihop have good reviews,restaurant_reviews
+74,how do you cook meatloaf,recipe
+75,recipe for traditional roast beef and gravy,recipe
+76,can you get me a table for 2 at diablo,restaurant_reservation
+77,search for a chili recipe for me,recipe
+78,how much time do i need to make the chicken,cook_time
+79,how healthy is pho,nutrition_info
+80,tell me all the things i need to buy to make pasta,ingredients_list
+81,can i use baking powder instead of baking soda,ingredient_substitution
+82,tell me what meal to eat from texas,meal_suggestion
+83,how is the steamed fish at harbor village,restaurant_reviews
+84,a bowl of cheerios with milk has how many calories,calories
+85,what would you suggest for dinner,meal_suggestion
+86,i need a good italian dish,meal_suggestion
+87,are the reviews ned get's good,restaurant_reviews
+88,what would be good for dinner,meal_suggestion
+89,can you recommend a decent place in chicago to get pizza,restaurant_suggestion
+90,what ingredients are necessary to make spaghetti carbonara,ingredients_list
+91,please provide an option for dinner,meal_suggestion
+92,tell me how to make chow mein,recipe
+93,what are the nutrition facts for a rodeo cheese burger at burger king,nutrition_info
+94,how long do i need to cook roast for,cook_time
+95,could you reserve table for 3 at carlos jr under the name adam at 4,restaurant_reservation
+96,can i use flour instead of cornstarch to make gravy,ingredient_substitution
+97,how healthy is tomato soup,nutrition_info
+98,how good are the review for yardhouse,restaurant_reviews
+99,how many calories are in oreos,calories
+100,how long does it take to cook ham,cook_time
+101,where are some good thai restaurants in las vegas,restaurant_suggestion
+102,how good are the ratings for the olive garden,restaurant_reviews
+103,can you give me a recipe for german chocolate cake,recipe
+104,does pizza hut have good reviews,restaurant_reviews
+105,make a reservation for tuesday at 7:00 pm at cielo for 2,restaurant_reservation
+106,please find me some good thai restaurants in new york city,restaurant_suggestion
+107,i would like a reservation for 6:30 pm at pietro's under the name david jones,restaurant_reservation
+108,are the reviews for chevy's any good,restaurant_reviews
+109,what do you purchase to put in a shepherd's pie,ingredients_list
+110,i wonder if it would be possible to switch from apples to grapes,ingredient_substitution
+111,what should i get to make the jamaican patties,meal_suggestion
+112,how do you make blackberry pie,recipe
+113,will you give me some guidance on how to make ceviche,recipe
+114,what do i need to cook chicken soup,ingredients_list
+115,how are those mcdonald's reviews looking,restaurant_reviews
+116,number of calories in coke,calories
+117,do you know how to make chow mein,recipe
+118,what is in a burrito recipe,recipe
+119,how many calories in chicken,calories
+120,is there any opinions on the sushi at yakamoto,restaurant_reviews
+121,could pizza be healthy,nutrition_info
+122,what are good places for a burrito in albuquerque,restaurant_suggestion
+123,under the name zebee book a reservation at the xenophobe for 3,restaurant_reservation
+124,how long is the chicken gonna take,cook_time
+125,where are the best places to eat,restaurant_suggestion
+126,how good are the ratings for chez panisse,restaurant_reviews
+127,can i substitute ginger for garlic,ingredient_substitution
+128,can i substitute bacon for sausage,ingredient_substitution
+129,can you tell me how many calories are in an apple,calories
+130,help me find some new dinner recipes,recipe
+131,i would like you to share with me the nutrition info for chicken nuggets,nutrition_info
+132,how many calories are in cookies,calories
+133,what reservations are available for 3 people at the xenophobe,restaurant_reservation
+134,i need some ideas for a mexican meal,meal_suggestion
+135,what decent restaurants around here are italian,restaurant_suggestion
+136,can i swap cayenne pepper for black pepper,ingredient_substitution
+137,how are the reviews for pasta at assagios,restaurant_reviews
+138,how many calories are in powdered donuts,calories
+139,can i substitute vinegar for apple cider vinegar,ingredient_substitution
+140,can you find me a recipe for salsa,recipe
+141,"5 people are going to be at tropicana by 8pm, reserve the table under martins name please",restaurant_reservation
+142,what's the calorie content of french fries,calories
+143,get reservations at olive garden for two at 7:00pm under michael,restaurant_reservation
+144,ingredients needed to make a mexican lasagna,ingredients_list
+145,how can i make my own doughnuts/what ingredients,ingredients_list
+146,where are the good thai restaurants in atlanta,restaurant_suggestion
+147,how long do i boil eggs,cook_time
+148,i would like you to secure a 4:30 pm reservation for five people at morton's steakhouse,restaurant_reservation
+149,please suggest a meal from italy to me,meal_suggestion
+150,what meal from italy do you suggest,meal_suggestion
+151,are the ratings for yardhouse good,restaurant_reviews
+152,how long does it take pork to cook,cook_time
+153,what ingredients are in coffee cakes,ingredients_list
+154,i need you to reserve a table for 4 at red robin under the name kevin at 7,restaurant_reservation
+155,are there are any good places in washington that serve cheese pizza,restaurant_suggestion
+156,does bjs get good reviews,restaurant_reviews
+157,how many kinds of nutrients does a glass of rice milk have,nutrition_info
+158,what are the nutritional facts of waffles,nutrition_info
+159,what ingredients do i need to make spaghetti,ingredients_list
+160,are there a lot of calories in muffins,calories
+161,how many calories are in a can of coke,calories
+162,list a few pizza places that have seating near my current location,restaurant_suggestion
+163,tell me the calorie content of frosted flakes,calories
+164,"i think we should reserve dad's regular table friday for 6 people, use his name, make that close to 4:00 pm at the club",restaurant_reservation
+165,any suggestions for a peruvian meal,meal_suggestion
+166,what's the nutritional information of iceberg lettuce,nutrition_info
+167,how long will the chicken take to cook,cook_time
+168,i want you to give me a suggestion for what to make for dinner,meal_suggestion
+169,how do i fry pork chops,recipe
+170,book 3 under the name zebee at xenophobe,restaurant_reservation
+171,please reserve me a table at hell's kitchen on may 3rd at 8 pm,restaurant_reservation
+172,can you give me a thai meal suggestion,meal_suggestion
+173,how are the reviews for mcdonald's,restaurant_reviews
+174,how long should i cook steak for,cook_time
+175,tell me how health chocolate is,nutrition_info
+176,give me expected number of calories in a breakfast burrito,calories
+177,how healthy is pizza,nutrition_info
+178,how long to cook steak for,cook_time
+179,please give me the nutritional information for an egg,nutrition_info
+180,could i use white wine instead of red wine in a recipe,ingredient_substitution
+181,is it possible to use baking soda instead of flour,ingredient_substitution
+182,what should i make for dinner,meal_suggestion
+183,which ingredients does gumbo have,ingredients_list
+184,i need a recipe for chicken pot pie,recipe
+185,can you find a good steakhouse for tonight,restaurant_suggestion
+186,how many calories are in a cookie,calories
+187,can i use baking soda instead of baking powder,ingredient_substitution
+188,what's the cooking time for chicken alfredo,cook_time
+189,i would like to hear what ideas you have about making dinner tonight,meal_suggestion
+190,can you tell me the nutritional information for chicken nuggets,nutrition_info
+191,how do i make tuna salad,recipe
+192,how long should i bake a cake,cook_time
+193,i need to know what restaurants are near me,restaurant_suggestion
+194,what's the time it takes to make a decent omelette,cook_time
+195,how many calories are in a bag of regular doritos,calories
+196,how long should i expect beef stroganoff to prepare,cook_time
+197,how long do i cook this for,cook_time
+198,what's the nutritional info for potato skins,nutrition_info
+199,please book a reservation for 8 pm at red robin under the name kevin,restaurant_reservation
+200,what ingredients are in salsa,ingredients_list
+201,what do people think of the new burger at mcdonalds,restaurant_reviews
+202,can you find a recipe on how to make chow mein,recipe
+203,for how long should i bake the brownies,cook_time
+204,the ingredients in pizza are which ones,ingredients_list
+205,does outback steakhouse have good reviews,restaurant_reviews
+206,can you suggest a thai restaurant,restaurant_suggestion
+207,what do i need to buy to make a spaghetti,ingredients_list
+208,look up easy to follow recipes for beef ribs,recipe
+209,give me restaurant reccomendations,restaurant_suggestion
+210,what are the nutrition facts for macaroni and cheese,nutrition_info
+211,tell me what's in tacos,ingredients_list
+212,i need some good suggestions for peruvian cuisine,meal_suggestion
+213,what ingredients do i need to make egg salad,ingredients_list
+214,i need an italian dinner idea,meal_suggestion
+215,what's a big bowl of ice cream contain in calories,calories
+216,what am i gonna need for sushi,ingredients_list
+217,is butter a substitute for oil,ingredient_substitution
+218,how many stars does brasserie les halles have,restaurant_reviews
+219,what is the total number of calories in a bag of potato chips,calories
+220,is it okay to switch apples for grapes,ingredient_substitution
+221,can you tell me the nutritional content of chicken nuggets,nutrition_info
+222,i'm famished so give me some places to eat!,restaurant_suggestion
+223,can you find me a recipe for coffee cakes,recipe
+224,how long does this dish need to be in the oven,cook_time
+225,nutrition information of mashed potatoes,nutrition_info
+226,what is the nutritional info for kraft mac 'n' cheese,nutrition_info
+227,is it acceptable to swap chicken for pork,ingredient_substitution
+228,can i exchange milk for cream in recipes,ingredient_substitution
+229,what are the minutes needed to cook the meal,cook_time
+230,how many calories in gum,calories
+231,show me ideas for hamburger,meal_suggestion
+232,i want the calorie content for a banana,calories
+233,does kentucky have any good restaurants that serve sushi,restaurant_suggestion
+234,how long to i bake the brownies,cook_time
+235,can i use colby jack cheese instead of cheddar in a recipe,ingredient_substitution
+236,"can you give me a vietnamese meal suggestion, please",meal_suggestion
+237,"hey computer, make a reservation for 2 for my parents at red lobster on wednseday next, 2:00pm if possible",restaurant_reservation
+238,are the donuts at tgi well reviewed,restaurant_reviews
+239,please suggest meals from italy to me,meal_suggestion
+240,what's the nutritional info for an apple,nutrition_info
+241,can you make a reservation for me at the restaurant,restaurant_reservation
+242,i need to know what ingredients are in a french baguette,ingredients_list
+243,give me a beef recipe,recipe
+244,give me the nutritional information for mashed potatoes,nutrition_info
+245,does ihop have positive reviews,restaurant_reviews
+246,do you know if i can use pepper and not salt,ingredient_substitution
+247,how are the ratings like for buffalo wild wings,restaurant_reviews
+248,can i substitute rice for potatoes,ingredient_substitution
+249,are french fries health or not,nutrition_info
+250,i want to eat at seven in the restaurant for two people,restaurant_suggestion
+251,how to make mac and cheese,recipe
+252,reserve a table for 3 at 7 for olive garden,restaurant_reservation
+253,about how long should you cook a 10 pound turkey,cook_time
+254,how do i go about cooking a 10lb turkey,recipe
+255,the ingredients in pizza are what,ingredients_list
+256,can i use sharp cheddar instead of muenster,ingredient_substitution
+257,what ingredients do i need to make pizza,ingredients_list
+258,can i substitute milk for almond milk,ingredient_substitution
+259,can you give me a meal suggestion from the south,meal_suggestion
+260,what do you think i should make for dinner,meal_suggestion
+261,how do i make beef stroganoff,recipe
+262,what are the nutrition facts for apple sauce,nutrition_info
+263,any fantastic restaurants to get shrimp at in atlanta,restaurant_suggestion
+264,give me the nutrition facts for chicken breast,nutrition_info
+265,reserve a table for two for 7:30 pm at dibruno's under patrick donoghue,restaurant_reservation
+266,"i'd like to make a reservation at rooth chris, can you do that",restaurant_reservation
+267,book a reservation for 5 at lawry's under the name chris,restaurant_reservation
+268,tell me what to make for dinner,meal_suggestion
+269,can you see how many calories are in cream of mushroom soup,calories
+270,please make me a reservation for monty's at noon for 55555,restaurant_reservation
+271,what are all of the ingredients for brownies from scratch,ingredients_list
+272,how long does it take to prepare a lasagna,cook_time
+273,can i use water instead of milk,ingredient_substitution
+274,how do i make lassagna,recipe
+275,any good pizza restaurants around here,restaurant_suggestion
+276,how good are the ratings for per se,restaurant_reviews
+277,give me some feedback about the pasta at piada please,restaurant_reviews
+278,schedule me a table for 2 at red lobster at 8,restaurant_reservation
+279,i want you to book a reservation for 8 pm at red robin under the name kevin,restaurant_reservation
+280,what do i need to make chicken salad,ingredients_list
+281,tell me the calorie content for an apple,calories
+282,tell me how many calories in a medium size apple,calories
+283,can you give me nutritional info on oranges,nutrition_info
+284,i would like you to suggest a chinese dish,meal_suggestion
+285,how long do you need to put the cuish in for,cook_time
+286,how long will it take me to make baked chicken,cook_time
+287,how many calories are in a sandwich,calories
+288,how long does pizza take to cook,cook_time
+289,can you suggest to me any meals from nigeria,meal_suggestion
+290,can you recommend any restaurants,restaurant_suggestion
+291,can you tell me the nutrition info for pork sausage,nutrition_info
+292,whats the calorie content of oatmeal,calories
+293,what is the calorie look like in apples,calories
+294,how long do i need to cook chili for,cook_time
+295,give me some options on what to cook for dinner,meal_suggestion
+296,how long should i cook chicken,cook_time
+297,how long will it take to make an omelet,cook_time
+298,make a reservation for chik-fil-a at 3 o' clock please,restaurant_reservation
+299,are the reviews for applebee's good,restaurant_reviews
+300,name a few good steakhouses in chicago,restaurant_suggestion
