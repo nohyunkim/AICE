@@ -1,0 +1,301 @@
+id,text,intent
+1,"can you find me a flight from portland, oregon to portland, maine for under $500 on delta",book_flight
+2,what's the timezone for london,timezone
+3,is vaccination necessary for travel to asia,vaccines
+4,find me a rental car from 2/28 - 3/1 in reno,car_rental
+5,my luggage is missing i was on frontier flight ab123 from seattle,lost_luggage
+6,does travelling to st petersburg require a travel visa,international_visa
+7,please book me a room in austin from tomorrow to the 2nd,book_hotel
+8,will you help me reserve a rental car for my trip to dallas,car_rental
+9,are there any good hotels in salem,book_hotel
+10,does south korea require an international visa,international_visa
+11,"i need a place in pittsburgh to stay from monday to friday, can you help",book_hotel
+12,use delta to book me a flight from dallas to pittsburgh,book_flight
+13,what's the funnest thing for a tourist to do in iceland,travel_suggestion
+14,will i have to apply for a visa if i want to visit mexico,international_visa
+15,do i need an international visa to get into italy,international_visa
+16,should i get a visa before going to cancun,international_visa
+17,help me find a hotel in columbus with good reviews,book_hotel
+18,i will need a rental car for travel,car_rental
+19,what shots do i need before going to africa,vaccines
+20,what timezone is melbourne in,timezone
+21,"i need assistance with my lost luggage, i was on american airlines ab123 out of talahasse",lost_luggage
+22,can you tell me the time zone for la,timezone
+23,rent a car for 3/1 through 3/3 in boston; i'd prefer an suv,car_rental
+24,check travel alerts for kenya,travel_alert
+25,what is the timezone for la,timezone
+26,book me a hotel in new york near the empire state building from marc 2nd to 4th,book_hotel
+27,how can i rent a ride in alaska from march 5th to march 18th,car_rental
+28,detroit is in what timezone,timezone
+29,are there travel notifications for columbia,travel_alert
+30,i need a hotel room that can host 5 people from tomorrow to saturday in denver,book_hotel
+31,suggest some things for me to do while i am in los angeles,travel_suggestion
+32,do you know the timezone for dublin,timezone
+33,can you tell me where flight dl123 is,flight_status
+34,what timezone would i be in if i traveled to moscow,timezone
+35,are there any travel bulletins about haiti,travel_alert
+36,i'm having trouble finding my luggage i was on delta flight ab123 out of new york,lost_luggage
+37,"if i go to evans, what should i do",travel_suggestion
+38,i am thinking of going to brazil and was wondering if that is hazardous,travel_alert
+39,"""i'm going on a flight from lax and going to phl, which is only $120 on june 15th",book_flight
+40,help me find things to do in nashville,travel_suggestion
+41,has flight dl123 arrived yet,flight_status
+42,what should i do for fun in tokyo,travel_suggestion
+43,"in x, help me book a car",car_rental
+44,find me a hotel with good reviews in phoenix,book_hotel
+45,should i get any vaccines before going over to the uk,vaccines
+46,what are some things i can do in portland,travel_suggestion
+47,what kinds of fun things are there in boston for tourists,travel_suggestion
+48,any travel advisories for portugal,travel_alert
+49,"i'm going to south africa, so should i get some vaccinations or anything",vaccines
+50,i'm looking for a roundtrip flight from fwa to hsv for march first to march fifth,book_flight
+51,where is flight dl123,flight_status
+52,has flight dl123 left,flight_status
+53,do you know of any well reviewed hotels in chicago,book_hotel
+54,vaccines for my trip to cuba,vaccines
+55,"if i’m in japan, what time zone am i in",timezone
+56,what timezone is miami in,timezone
+57,where in syracuse can i book a car,car_rental
+58,would you look up roundtrip flights from dallas to houston for march 7 and march 10,book_flight
+59,i would appreciate it if you could tell me the status of my southwest flight,flight_status
+60,when does my flight arrive,flight_status
+61,what is texas's timezone,timezone
+62,name some things i should do while in evans,travel_suggestion
+63,who can i turn to if i lost my luggage,lost_luggage
+64,"if i go to brazil, do i need to get an international visa",international_visa
+65,do i need any vaccines before traveling to brazil,vaccines
+66,schedule flight from madison to atlanta on delta,book_flight
+67,can you see if you can track where my luggage is,lost_luggage
+68,show me a well reviewed hotel in evans,book_hotel
+69,would you let me know what flights are available out of dallas to el paso on march 20 for under $400,book_flight
+70,what time is my flight scheduled to leave,flight_status
+71,"what are some fun, tourist sites to see in nyc",travel_suggestion
+72,i am wanting you to book me a flight from houston to miami on united airlines,book_flight
+73,who do i contact for lost luggage,lost_luggage
+74,can you look for a denver international to new york international round trip flight for the 5th though 8th,book_flight
+75,what are some roundtrip flights from dallas to los angeles from march 2 to march 10,book_flight
+76,"""i'm fly out from lax to phl this weekend for around $120",book_flight
+77,i'm looking for a roundtrip flight from afw to dgb for tomorrow until next week,book_flight
+78,please book a car for me in ho chi minh,car_rental
+79,do i need a vaccination to go to europe,vaccines
+80,i need to rent a car for may 10th to may 15th in lizton and i'd like a bmw,car_rental
+81,i need a flight from denver international to new york international round trip for the 4th though the 8th,book_flight
+82,are visas required to go to cuba,international_visa
+83,what timezone is china in,timezone
+84,i want a rental car that is available tomorrow and that i can keep for four days please find me one,car_rental
+85,should i get an internation visa to go to switzerland,international_visa
+86,traveling to the uk am i going to need any specific shots,vaccines
+87,i wanna find a hotel with good reviews in phoenix,book_hotel
+88,"book flights for me from nyc to la on march 1, returning on march 5",book_flight
+89,do i need an international visa to go to south korea,international_visa
+90,i am traveling to paris soon and would like some suggestions of what to do and see,travel_suggestion
+91,i need a rental car for sfo from friday to saturday,car_rental
+92,confirm a flight for me from ft lauderdale to houston on southwest,book_flight
+93,do i need a visa to go to cuba,international_visa
+94,i think my luggage has been lost,lost_luggage
+95,travel alert in cuba,travel_alert
+96,what type of specific shots should i get before flying to south korea,vaccines
+97,does mexico require an international visa,international_visa
+98,tell me flight dl123's statud,flight_status
+99,book me a hotel in st louis near the arch from march 2nd to 5th,book_hotel
+100,what's the procedure to deal with lost luggage,lost_luggage
+101,can you help me find my luggage it was lost on delta flight abc123 from houston,lost_luggage
+102,have there been any travel alerts issued for france,travel_alert
+103,help me book a car rental in austin for april 11th to 13th get me a sedan if possible,car_rental
+104,what timezone is scotland in,timezone
+105,i'm going to india do i need some shots,vaccines
+106,i need the time zone for la,timezone
+107,do i have to get a shot for travel to taiwan,vaccines
+108,"i lost my luggage, what now",lost_luggage
+109,let me know what flights there are out of dallas to miami on march 10 for under $450,book_flight
+110,in which timezone is jamaica,timezone
+111,i want to explore a new place but don't know where i should go do you have any ideas,travel_suggestion
+112,"i would like to find a list of cool things recommended for tourists in copenhagen, denmark",travel_suggestion
+113,tell me what timezone finland is in,timezone
+114,how safe is visiting canada this week,travel_alert
+115,when will they let me board,flight_status
+116,i'm striving to find a 2-way flight from jfk to dtw for w to july 3,book_flight
+117,what timezone is los angeles in,timezone
+118,is it necessary to apply for a tourist visa for mexico,international_visa
+119,what timezone is paris in,timezone
+120,find a suitable lodging in vancouver on march 16-19,book_hotel
+121,do i need to have any shots to visit chile,vaccines
+122,are there any reputable car rental places in seattle,car_rental
+123,is it safe to go to north korea,travel_alert
+124,safety concerns for malaysia,travel_alert
+125,give me some awesome travel destinations,travel_suggestion
+126,what can i do in evans,travel_suggestion
+127,what do you recommend to do in vegas,travel_suggestion
+128,i would like to know when my flight scheduled to board,flight_status
+129,what is the status of my frontier flight,flight_status
+130,i can't find my luggage,lost_luggage
+131,"book me a flight to dallas from st, paul, minnesota on delta airlines",book_flight
+132,please get me a flight booked from miami to dallas on american airlines,book_flight
+133,whats my delta flight's status,flight_status
+134,i will be in boston from march 2 to march 4 can i rent a car for that time,car_rental
+135,what are some cool tourist attractions in england,travel_suggestion
+136,is there a travel alert for spain,travel_alert
+137,please tell me what shots i am required to get to travel to india,vaccines
+138,does greece currently have any travel alerts in place,travel_alert
+139,i seem to have lost my luggage! what are my options now,lost_luggage
+140,what's the timezone in valencia,timezone
+141,book a car rental to miami florida today,car_rental
+142,"in aiken, get me a rental for may 12 to may 16",car_rental
+143,does france have their own version of a visa,international_visa
+144,are more shots needed to travel to argentina,vaccines
+145,is it safe to travel to norway,travel_alert
+146,do i need to apply for a visa for my trip to india,international_visa
+147,i am itching to travel but don't know where to go,travel_suggestion
+148,what timezone is boston in,timezone
+149,what is the timezone for houston,timezone
+150,i need la's time zone,timezone
+151,what are some interesting things i can do while in raleigh,travel_suggestion
+152,i want to find a roundtrip flight from philadelphia to sioux falls from august 3rd through august 25th,book_flight
+153,what do i have to do if i lost my luggage,lost_luggage
+154,are vaccinations necessary to go there,vaccines
+155,when will my flight take off,flight_status
+156,is there someone i can talk to since i am in the airport waiting for my luggage which never came,lost_luggage
+157,i need a hotel room that is big enough for eleven people from march 10th to the 15th in phoenix,book_hotel
+158,do i need a us visa for cuba,international_visa
+159,what documents to i need to go to egypt,vaccines
+160,does finland have any travel alerts i should be aware of,travel_alert
+161,is it possible for a hotel to be booked by you for me in afghanistan at the zoo for the 10th to the 15th,book_hotel
+162,i need to know the status of my american airlines flight,flight_status
+163,are there any travel alerts for juarez,travel_alert
+164,i need to rent a car from traveler's rent a car downtown and make it from friday the 6th to monday the 9th cheapest available,car_rental
+165,i'd like to reserve a high-end car that seats 5 comfortably for april 12th through 18th for st louis missouri,car_rental
+166,reserve me a flight from ft lauderdale to houston on southwest,book_flight
+167,buy delta ticket madison to atlanta,book_flight
+168,do i need a travel visa to visit germany,international_visa
+169,please suggest some fun tourist activities in tokyo,travel_suggestion
+170,which types of vaccinations are required when leaving the united states,vaccines
+171,what things are there to do in portland,travel_suggestion
+172,what time is it in phoenix,timezone
+173,is there a travel alert in argentina,travel_alert
+174,i'm going to need a hotel room for 8 people in tallahassee from 3/10 until 3/12,book_hotel
+175,time zone in france,timezone
+176,can you find me a reputable hotel in honolulu,book_hotel
+177,what sorts of activities should i get up to while i am in dublin,travel_suggestion
+178,book me a car rental in wichita,car_rental
+179,whats the status of my singapore flight,flight_status
+180,book me a room on november 11 to 15 in cali,book_hotel
+181,is there a travel alert for canada,travel_alert
+182,do i need a visa for canada,international_visa
+183,will i need a travel visa to go to canary islands,international_visa
+184,am i safe to go to africa,travel_alert
+185,are visas needed to travel to jamaica,international_visa
+186,"will you help me rent a car from march 2 to 6th in dallas i want a bmw suv, if possible",car_rental
+187,i'm not able to find my luggage and i was on southwest airlines flight ab123 out of houston,lost_luggage
+188,at what point should the flight land,flight_status
+189,i need a flight from denver international to new york for under 700 on the 3rd,book_flight
+190,which timezone is las vegas in,timezone
+191,will i need a visa to visit ireland,international_visa
+192,could a hotel be booked for me in afghanistan at the zoo for the 10th to the 15th,book_hotel
+193,help me find a car to rent,car_rental
+194,i need to book a roundtrip flight from dallas to los angeles from march 2 to march 10,book_flight
+195,i need a rental car,car_rental
+196,compare fares for al italia from bucharest to tampa returning before thanksgiving,book_flight
+197,"i am going to be traveling in turkey, are there any alerts",travel_alert
+198,find out the best tourist attractions to visit in moscow,travel_suggestion
+199,could you make a flight reservation with air emirates from orlando to london,book_flight
+200,"can you give me some fun suggestions for tourists to check out in las vegas, please",travel_suggestion
+201,do i need a visa for germany,international_visa
+202,is it possible to get a ford in austin from may the 5th to may the 7th of this year,book_hotel
+203,locate lost luggage from flight america airlines in o'hare,lost_luggage
+204,will ecuador require proof of any shots for me to go there,vaccines
+205,which shots do i need to get before i go to africa next week,vaccines
+206,when will my jetblue flight get here,flight_status
+207,what timezone is hanoi in,timezone
+208,i'm going to mexico; do i need an international via,international_visa
+209,create a reservation novemeber 11 to 15 in cali,book_hotel
+210,if i go to canada next month do i need a visa,international_visa
+211,show me roundtrip flights from dallas to houston for march 7 and march 10,book_flight
+212,get me a hotel in phoenix near chase field from january 4th to the 8th,book_hotel
+213,can i get a jeep to rent in bangor from the first of the month to a week after the first,car_rental
+214,how safe is it to travel to germany,travel_alert
+215,could you help with booking a car rental for me in seattle,car_rental
+216,do you have a car rental in new york from june 6th to june 9th,car_rental
+217,i need a hotel room for 4 people from may 3 to may 5 in boston,book_hotel
+218,i got to vegas airport but my bags didn't,lost_luggage
+219,"find and book a hotel in md, baltimore starting on the 7th to the 9th",book_hotel
+220,what timezone do they use in la,timezone
+221,what happened to my luggage,lost_luggage
+222,find the applicable timezone for austin,timezone
+223,what's a good place to vacation,travel_suggestion
+224,what is the next thing i should do if i lost my luggage,lost_luggage
+225,can you tell me what to do as i am in the airport and have been for some time and there is still no sign of my suitcase,travel_suggestion
+226,i really need you to find me a hotel with good reviews in phoenix,book_hotel
+227,do i need a vaccination to go to greece,vaccines
+228,what time is my flight going to land,flight_status
+229,what is there to do in evans,travel_suggestion
+230,please tell me if i need any shots before i go to mexico,vaccines
+231,do i need any shots before i go to south africa,vaccines
+232,when is my flight boarding,flight_status
+233,i need to rent a car in boston for march 2 until march 4,car_rental
+234,i can't seem to track down my luggage,lost_luggage
+235,it looks as though my luggage has been lost,lost_luggage
+236,could you tell me the status of my frontier flight,flight_status
+237,are there any travel alerts for brazil,travel_alert
+238,what timezone is detroit in,timezone
+239,what step should i take next if i lost my luggage,lost_luggage
+240,i really need to get a volkswagen car rental for march 5th to march 8th in phoenix,car_rental
+241,please tell me when my flight will land,flight_status
+242,is there a travel alert in spain,travel_alert
+243,can i rent a sports car in augusta for 3/4 through 3/8,car_rental
+244,what are some good restaurants in chicago,travel_suggestion
+245,do i need an international visa to go to mexico,international_visa
+246,i can't find any of my luggage!,lost_luggage
+247,do i need to get vaccines before my trip,vaccines
+248,"is my flight, dl123 on time",flight_status
+249,i need to know if i need a visa to travel to el salvador,international_visa
+250,show me how to rent a car in las vegas,car_rental
+251,my luggage is missing off of american airlines flight ab123 out of chicago,lost_luggage
+252,what vaccines do i need before i travel there,vaccines
+253,i want to go to china but am not sure if i need an international visa,international_visa
+254,is it safe to travel to russia,travel_alert
+255,can you find me a hotel in columbus with good reviews,book_hotel
+256,on flight america airlines in o'hare lost luggage,lost_luggage
+257,"is there anything fun to do in manassas, virginia",travel_suggestion
+258,might i need to get a visa to travel to venezuela,international_visa
+259,at what point will this flight start letting people board,flight_status
+260,do i need to get any shots to travel to mexico,vaccines
+261,give me the status of flight dl123,flight_status
+262,is flight dl123 delayed,flight_status
+263,i'm travelling to boston on march 2 until march 4 please make a hotel reservation for me,book_hotel
+264,im at lax and my bags aren't,lost_luggage
+265,should i get a vaccination before i go to katmandu,vaccines
+266,in which time zone does denver reside,timezone
+267,"if you're in melbourne, what timezone are you in",timezone
+268,list roundtrip flights available from dallas to los angeles from march 2 to march 10,book_flight
+269,book a flight from denver to austin on the 16th and returning on the 20th,book_flight
+270,can you find out what happened to my luggage,lost_luggage
+271,"where is my luggage, i was on delta flight ab123 out of dc",lost_luggage
+272,are there any travel alerts for mountain view,travel_alert
+273,when will my panam flight be arriving,flight_status
+274,why is my luggage not here,lost_luggage
+275,do i need a travel visa to visit canada,international_visa
+276,i need a room in indianapolis near the track from may 2nd through the 5th,book_hotel
+277,i am going to travel to mexico soon; do i need to get a visa,international_visa
+278,do i need to see the doctor for shots before i go to south africa,vaccines
+279,is france safe to travel to,travel_alert
+280,can you reserve a hotel for myself a hotel in afghanistan at the zoo for the 10th to the 15th,book_hotel
+281,does japan have any travel alerts i should be aware of,travel_alert
+282,"can you give me the travel alerts for jalisco, mexico",travel_alert
+283,is there a travel alert for that country,travel_alert
+284,i need a hotel booked in denver near the museum from friday to saturday,book_hotel
+285,"find me a flight from nyc to la on march 1, returning on march 5",book_flight
+286,can you get me any recommendations for the place i'm traveling to,travel_alert
+287,are there any travel warnings for london,travel_alert
+288,is my spirit flight running on time,flight_status
+289,what time is my flight supposed to board,flight_status
+290,i need you to find me a hotel with good reviews in phoenix,book_hotel
+291,is traveling to dublin safe (will dublin be safe),travel_alert
+292,i need your help to find a good reviewed hotel in washington,book_hotel
+293,is it recommended to get any specific shots before i travel to canada,vaccines
+294,what shots do i need to get in order to travel to khartoum,vaccines
+295,what are some local attractions in portland,travel_suggestion
+296,do i need any shots if i travel to africa,vaccines
+297,are there any specific shots i should get before traveling to england,vaccines
+298,what are some exciting things that are a must do for tourists visiting sedona,travel_suggestion
+299,for flight dl123 what's the status,flight_status
+300,what's the news with my delta flight,flight_status
