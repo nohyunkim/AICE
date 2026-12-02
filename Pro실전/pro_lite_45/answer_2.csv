@@ -1,0 +1,301 @@
+id,text,intent
+1,so what kind of gas does my car need,gas_type
+2,can my car get to reno with the gas currently in my tank,gas
+3,what octaine is recommended for this car,gas_type
+4,i shall know how low are my tires on air,tire_pressure
+5,we need an uber pool for 2 passengers going to the greenboro airport,uber
+6,whats the fuel economy of this car,mpg
+7,what's the required fuel type for my car,gas_type
+8,when is my car's next oil change supposed to be,oil_change_when
+9,can you give me a traffic update for a trip to the grocery store,traffic
+10,how much time to reach doctors office,distance
+11,what type of fuel does my car need,gas_type
+12,please give me a quick tutorial on jump starting my car,jump_start
+13,what's my car's miles per gallon,mpg
+14,is traffic heavy on my route to washington,traffic
+15,how do i jump start my car,jump_start
+16,tell me the right kind of gas for this car,gas_type
+17,do i need to fill my tires,tire_pressure
+18,can you tell me the nearest restaurant to me and give me directions,directions
+19,when is my oil due to be changed,oil_change_when
+20,when's the next time i have to get an oil change,oil_change_when
+21,tell me the tools i need to jump start my car,jump_start
+22,how many mpg does this car have,mpg
+23,how many miles does my car get per gallon,mpg
+24,how might i go about jump starting a car,jump_start
+25,what should i do now that my car battery is dead,jump_start
+26,when will my car need an oil change,oil_change_when
+27,please check the amount of gas i have,gas
+28,where is the closest starbucks,directions
+29,how long will it take to get to phoenix,distance
+30,can you send me an uber to go to a restaurant in downtown phoenix,uber
+31,what kind of gas can i put into this car,gas_type
+32,starbucks near me,directions
+33,i want to get directions to the closest atm,directions
+34,what do i do if my car battery died,jump_start
+35,please look up the this cars mpg,mpg
+36,call an uber that fits 5 people that are on their way to wendys,uber
+37,tell me the kind of fuel that my vehicle operates on,gas_type
+38,should i a gas refill for my car at the next gas station,gas_type
+39,what's the traffic like on the way to patterson,traffic
+40,where is the nearest movie theater to time' square,directions
+41,what's my car's gas mileage,mpg
+42,"tell me about traffic conditions in ocean city, nj on sunday mornings around 10 am in the summer",traffic
+43,show me the way to jump start a battery,jump_start
+44,how much is this mpg,mpg
+45,what is the car's tire pressure,tire_pressure
+46,am i ready for an oil change soon,oil_change_when
+47,i need to know when to change oil,oil_change_when
+48,"usually, how long does is the commute to brooklyn by bus",distance
+49,is there traffic up ahead,traffic
+50,how long does it take to get downtown by bus,distance
+51,give me the tire pressure for the car,tire_pressure
+52,how bad is traffic on the way into oakville right now,traffic
+53,is there traffic on the way,traffic
+54,whats the travel time to redmond right now,distance
+55,tell me how to jump start my car,jump_start
+56,where is the closest target,directions
+57,the car feels wobbly so check my tire pressure,tire_pressure
+58,what gas does the car use,gas_type
+59,is the pressure in my tires optimal,tire_pressure
+60,"from here, i take this bus to go to brooklyn and how long is the commute",distance
+61,is there traffic on my way to work today,traffic
+62,which type of gas does my car use,gas_type
+63,"the cars riding funny, does the tire pressure feel low to you",tire_pressure
+64,can you tell me what kind of gas your car uses,gas_type
+65,tell me the fuel my car takes,gas_type
+66,how many mpg does my car get,mpg
+67,"my car is dead, what do i need to jump start it",jump_start
+68,i need to know how to get my car jump started,jump_start
+69,tell me the gas mileage on my car,mpg
+70,how much mpg do i have,mpg
+71,how can i find out what my tire pressure is,tire_pressure
+72,where should i go to get my dead car battery checked out,jump_start
+73,how long is a bus ride to the library,distance
+74,tell me what the gas mileage is on my car,mpg
+75,how much petrol do i have,gas
+76,can i make it to work with my current fuel level,gas
+77,how do i get to the college by bus,directions
+78,inform me as to how much gas my car has,gas
+79,is there an uber that drives to the bank on 5th that can hold 3 people,uber
+80,i gotta know when should i get my oil changed next,oil_change_when
+81,i need to know how long it will take me to get to the bank,distance
+82,"my oil seems pretty black, does that mean i should change it",oil_change_when
+83,can you tell me the miles per gallon rate of my car,mpg
+84,how many miles per gallon does it get on the highway,mpg
+85,call an uber for 2 people to go to fourth street live,uber
+86,do i have enough fuel to get to buffalo,gas
+87,does it matter what kind of gas i fill up my car with,gas_type
+88,tell me how i know when i need an oil change,oil_change_when
+89,what do you need to jump a car,jump_start
+90,how often should the oil get changed,oil_change_when
+91,i would like to know the mpg of my car,mpg
+92,is there traffic right now on my route to work,traffic
+93,please help me figure out how to jump start my car,jump_start
+94,where is the closest bathroom to the statue of liberty,directions
+95,get me an uber for 4 heading to miam,uber
+96,at around noon what is the traffic typically like on the route to the hopsital,traffic
+97,how's the mpg for this on the freeway,mpg
+98,how to jump start a car,jump_start
+99,do the tires look a little low on pressure,tire_pressure
+100,what kind of gas will i need to put in this car,gas_type
+101,what steps should i take if i think my car battery is dead,jump_start
+102,let me know the traffic in tempe,traffic
+103,are there alot of cars on the road before the stadium,traffic
+104,what are some ways to jump start a car,jump_start
+105,is there a certain type of gas i need to use,gas_type
+106,when should i change my oil next,oil_change_when
+107,is unleaded ok or should i use premium,gas_type
+108,when do i need to change my motor oil again,oil_change_when
+109,do i have enough fuel to get to tampa,gas
+110,do i have enough fuel for the drive to tampa,gas
+111,can i get an uber for five people to go to the national gallery of art,uber
+112,i need an uber for 5 people to go to the statue of liberty,uber
+113,check how much air is in my tires,tire_pressure
+114,how long does it take to get to universal studios in los angeles,distance
+115,i'm going to need an uber to take 4 people to the mall,uber
+116,how long does oil last in a car,distance
+117,what is the level of air pressure of my tires,tire_pressure
+118,what type of fuel is used for this vehicle,gas_type
+119,check: car gas mileage,mpg
+120,what is the traffic situation at the olive garden restaurant,traffic
+121,what is the mpg on this car,mpg
+122,number for aaa to help with dead car battery,jump_start
+123,when should i change my oil again,oil_change_when
+124,"please book me an uber and enter destination penn station, new york",uber
+125,what percent of gas do i have left,gas
+126,how much pressure is in my tires,tire_pressure
+127,what is the length of time it takes to get to phoenix,distance
+128,i need to know how much gas i have,gas
+129,"will you guide me through the process to jump start my car, please",jump_start
+130,how much gas do i have in my tank,gas
+131,how bad is the traffic,traffic
+132,i need an uber that fits ten people to go to chipotle,uber
+133,my next oil change is when,oil_change_when
+134,"i need to get to a church immediately, please take me to one!",uber
+135,how do i jump start my car battery,jump_start
+136,"i am on main street now, where is the closest bus stop to me",directions
+137,i'd just like to know how much gas is in my vehicle,gas
+138,what's my air pressure right now,tire_pressure
+139,is my tire pressure in the correct range,tire_pressure
+140,i need to know my cars mpg,mpg
+141,what is the time frame to get to phoenix,distance
+142,look up uber to downtown,uber
+143,i must know what the traffic typically like at 3:30 on the route to phoenix,traffic
+144,tell me the type of fuel my car takes,gas_type
+145,what type of gas does the car use,gas_type
+146,search for the nearest expressway to the airport,directions
+147,please book me an uber ride to the stadium,uber
+148,would you give me directions to the closest starbucks restaurant,directions
+149,how do i jump start a fiat,jump_start
+150,book me an uber to olive garden,uber
+151,where can i find my gas tank,gas
+152,about how much time will it take to get to the laundry in this area,distance
+153,go ahead and give me the tire pressure of my vehicle,tire_pressure
+154,where is the closest pharmacy,directions
+155,what is the amount of miles per gallon this car gets on the highway,mpg
+156,what gas does my car use,gas_type
+157,i need an uber for 5 people to go to wendys,uber
+158,should i be concerned about the air in my tires,tire_pressure
+159,take me to the nearest dairy queen,directions
+160,assist me with finding an uber to big ben,uber
+161,is the air pressure on my tires low,tire_pressure
+162,i need directions to get to olympia by bus,directions
+163,"by bus, how long would it take to get to detroit",distance
+164,where's the gas tank level at,gas
+165,"my car battery died, what should i do",jump_start
+166,is the beltway backed up in traffic on saturday mornings at 11 am during the cherry festival,traffic
+167,how much pressure is in my car's tire,tire_pressure
+168,please measure my tire pressure,tire_pressure
+169,let me know how low the air in my tires are,tire_pressure
+170,does this care use premium gas,gas_type
+171,when do i need to change my oil,oil_change_when
+172,how long does it take to get to the airport in dallas,distance
+173,how long would it take to get to times square by bus,distance
+174,tell me my car's gas mileage please,mpg
+175,can you find me an uber and have it here at 7pm,uber
+176,connect me with an uber,uber
+177,tell me where is the closest coffee shop,directions
+178,get me an uber to chilis,uber
+179,show me the nearest gas station,directions
+180,what steps do i need to follow to jump start my car,jump_start
+181,what is the gas mileage for the car that i drive,mpg
+182,when's the next time i ought to change my oil,oil_change_when
+183,will i make it to my current destination on this fuel tank,gas
+184,how do i get to the grocery store by bus,directions
+185,how long will it take me to get to red robin in glendale,distance
+186,what level is my gas at,gas
+187,what is the amount of gas left,gas
+188,what steps should be taken to jump start a car,jump_start
+189,how do i know when i have to change my oil,oil_change_when
+190,when is the next time i need to get an oil change,oil_change_when
+191,are my tires good on pressure,tire_pressure
+192,how does this cars mpg do on the highway,mpg
+193,what's the non-city mpg for this car,mpg
+194,i need to know what traffic will be like in temp,traffic
+195,do the tires need air,tire_pressure
+196,please get me an uber to get to the movies,uber
+197,do you change the oil in your car more than once a year,oil_change_when
+198,how much gas is left,gas
+199,approximately how long does it take to get to the resort in miami,distance
+200,take me to the closest walmart,directions
+201,book me an uber for a party of 5 to the salvage yard off maple,uber
+202,tell me my car's tire pressure,tire_pressure
+203,how's traffic on i 95,traffic
+204,can i reach seattle with this amount of fuel,gas
+205,can you tell me the traffic situation from philadelphia to the new jersey turnpike,traffic
+206,what does the gas meter read,gas
+207,how much traffic is there before the stadium,traffic
+208,when do i need to get an oil change,oil_change_when
+209,what's my car's tire pressure,tire_pressure
+210,how long is it gonna take to get to red robin in avondale,distance
+211,tell me how traffic is looking on the interstate,traffic
+212,call an uber to take a group of 4 from this bar to the one on maple st,uber
+213,can you tell me how to jump my car,jump_start
+214,how bad is traffic to the closet atm machine,traffic
+215,how is traffic nearest the ben franklin bridge philadelphia heading to the new jersey turnpike,traffic
+216,it takes how long to get to the beach in santa barbara,distance
+217,how far can the car get per gallon on the highway,mpg
+218,how long will it take me to get to phoenix,distance
+219,how's the traffic looking if i headed to fred meyer,traffic
+220,is my gas tank full or empty,gas
+221,i would like to know the kind of gas that this car uses,gas_type
+222,i need instructions to walk me through jump starting my car,jump_start
+223,how full are my tires,tire_pressure
+224,what is the mpg for this car,mpg
+225,can i use any fuel in my car,gas_type
+226,i need you to schedule an uber pickup for me and three other people at 7pm to go to abe's pizza,uber
+227,can i get to susan's house with my current tank,gas
+228,"so, does it take long to get to dodger stadium in anaheim",distance
+229,do i need cables to jump start my car,jump_start
+230,i need rules for jump starting,jump_start
+231,tell me how much gas i have,gas
+232,what kind of gas does this car take,gas_type
+233,what do i need to do to get my car jump started,jump_start
+234,i need to know the type of gas for this car,gas_type
+235,how much air is in my tires,tire_pressure
+236,where is the nearest wal mart,directions
+237,where can i find information on oil changes for my car,oil_change_when
+238,where's the nearest gas station,directions
+239,find me an uber to downtown,uber
+240,mpg of this car,mpg
+241,how close is a gas station to mcdonalds,directions
+242,can you give me the car's mpg for the city,mpg
+243,there is no juice in my battery please help,jump_start
+244,let me know how much gas i have,gas
+245,when will my car need new oil,oil_change_when
+246,tell me what kind of gas this car uses,gas_type
+247,how do i get downtown by foot,directions
+248,how do i get to new york by bus,directions
+249,when should i get my oil changed,oil_change_when
+250,are there any ubers available in my area right now,uber
+251,i'm going to the movies book an uber for 6 people,uber
+252,direct me to the closest starbucks near home,directions
+253,what is the proper fuel type for my car,gas_type
+254,i would like to get an uber to the movies,uber
+255,i need ti know the traffic in tempe,traffic
+256,"if i leave now, how long will it take me to drive to cape hatteras",distance
+257,are there any ubers available that fit 5 people we are going to wendys,uber
+258,"if i take the bus, how long will it take to get to dubrovnik",distance
+259,can i get an uber to central park for 5,uber
+260,how long does it take to get to the park in detroit,distance
+261,what do i do to jump start my car,jump_start
+262,i must know when should i get my oil changed next,oil_change_when
+263,how long will it take me to get to walmart,distance
+264,how many minutes am i from texaco,distance
+265,are my tires filled properly,tire_pressure
+266,how long's it take to get to the panera downtown,distance
+267,i must know what the traffic is like on the way to phoenix,traffic
+268,what kind of mileage does this car get,mpg
+269,i want to know the time to get to td bank in toms river,distance
+270,what fuel do i need for my car,gas_type
+271,i want to see the golden gate bridge and i'm walking on 5th street right now,directions
+272,what is the pressure of my tires,tire_pressure
+273,i need to know how much gas i got,gas
+274,how's the air pressure in my tires,tire_pressure
+275,what kind of fuel does my vehicle run on,gas_type
+276,what's the nearest starbucks,directions
+277,can i put normal unleaded in this car,gas_type
+278,what's left in my gas tank,gas
+279,what's the mpg of this car,mpg
+280,is there traffic on i-95 north to new york from philadelphia,traffic
+281,how many miles until i get to the beach,distance
+282,give me an idea of traffic on the way to the doctors office at 6,traffic
+283,tell me the amount of gas i have,gas
+284,when will i need another oil change,oil_change_when
+285,how much air pressure is in my tires,tire_pressure
+286,what's my current fuel level,gas
+287,is there traffic on bramble lane,traffic
+288,i need to know traffic patterns heading to the george washington bridge from manhattan,traffic
+289,i need to know where the nearest place that has mountain dew is,directions
+290,what kind of gas does my car need,gas_type
+291,when should i change my car oil,oil_change_when
+292,how can i take a bus to dallas,directions
+293,when should my oil get changed,oil_change_when
+294,when do i need to change my oil again,oil_change_when
+295,how long does it take to get to applebees in new york,distance
+296,how many mpg does this rig get when i'm in the city,mpg
+297,help me get an uber to ann arbor,uber
+298,do i have enough gas left to make it to tampa,gas
+299,how do i get to statue of liberty by bus,directions
+300,when do i need to change my motor oil next,oil_change_when
