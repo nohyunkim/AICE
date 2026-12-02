@@ -1,0 +1,301 @@
+id,text,intent
+1,i wanna know where to get my w2,w2
+2,where can i find a w2,w2
+3,w-2 tax form where is it,w2
+4,could you please inform me what health plan i am currently on,insurance
+5,"is it possible for me to take a pto for two days, starting february 7",pto_request
+6,help me to roll over my 401k,rollover_401k
+7,when will i recieve another paycheck,payday
+8,which meetings do i have today,meeting_schedule
+9,"where can i get the form i need to do my taxes, please",w2
+10,can you tell me my income tax,taxes
+11,i need to transfer my 401 k,rollover_401k
+12,"hey, anyone seen my w-2",w2
+13,tell me where a w2 is available please,w2
+14,what insurance plan do i have,insurance
+15,"i enrolled in an insurance plan, what one was it",insurance
+16,i recently got a new job and need assistance with my 401k rollover,rollover_401k
+17,i wanna know the next holiday,next_holiday
+18,i need a pto request for the dates jan 15th to jan 20th,pto_request
+19,what does it look like my state taxes will add up to,taxes
+20,did i receive my paycheck this week,payday
+21,i need to do taxes and have to get a w2,w2
+22,help me set up a direct deposit,direct_deposit
+23,how long before the next holiday here,next_holiday
+24,i need to request a vacation,pto_request
+25,i want to request pto from november 7 to 11,pto_request
+26,how to set up direct deposit for paychecks,direct_deposit
+27,let me know how long until the next day off,next_holiday
+28,do you know the process to rollover my 401k,rollover_401k
+29,how much can i expect on my next check,payday
+30,when can i put a pto request in for feb 22 to march 1,pto_request
+31,i need a pto request for march 3rd and 4th,pto_request
+32,where can i get a w2,w2
+33,when is my next vacation day,next_holiday
+34,i want my 401k rolled over to a new workplace,rollover_401k
+35,do i have any meetings between 1 and 8 pm,meeting_schedule
+36,when's my meeting with richard,meeting_schedule
+37,is there any meetings from 5 to 6 pm,meeting_schedule
+38,are there any holidays coming and when,next_holiday
+39,how do i set up direct deposit for my first national account,direct_deposit
+40,how can i have my paycheck directly deposited,direct_deposit
+41,how much am i paid a year,income
+42,which health plan am i currently enrolled in,insurance
+43,create a pto request for march 21st to march 26th,pto_request
+44,where can i get a w2 form from,w2
+45,are there any holidays this month,next_holiday
+46,what is the total of my state taxes,taxes
+47,what was the date when i last go paid,payday
+48,walk me through on how to roll over my 401k,rollover_401k
+49,what has my income been like,income
+50,what do i do to have my paycheck deposited directly in my account,direct_deposit
+51,what do i make annually,income
+52,when was my last payment,payday
+53,which insurance do i have,insurance
+54,what is the process for making a vacation request,pto_request
+55,where do i locate the form that has my tax information,w2
+56,where is the w-2 form located,w2
+57,i desperately need to rollover my 401k somehow,rollover_401k
+58,i need more information about my income,income
+59,"could you submit a pto request for me from dates mar 3 to 9, please",pto_request
+60,how would you define my health benefits,insurance
+61,have i been sent my w-2 in my email,w2
+62,i need help getting a w-2,w2
+63,what plan am i paying for,insurance
+64,how much money do i make,income
+65,make a pto request for dates november 11 to black friday,pto_request
+66,who has the tax form that shows my wages,w2
+67,how many total meetings will i have between 2 and 5,meeting_schedule
+68,what meetings do i have today between noon and one,meeting_schedule
+69,what meetings are on my schedule today,meeting_schedule
+70,do i have a meeting with paul today,meeting_schedule
+71,my income equals what amount,income
+72,what are my insurance advantages,insurance
+73,yearly salary,income
+74,how much is on my paycheck this week,income
+75,explain to me how transferring my 401k works,rollover_401k
+76,what day is our next free day,next_holiday
+77,how much money will i get or owe on my federal tax return,taxes
+78,"i need to know what my health benefits cover, please",insurance
+79,how much do you start at,income
+80,can a 401k be rolled over,rollover_401k
+81,let's do a personal pto request for the dates may 12th to may 15th,pto_request
+82,how do i move my 401k,rollover_401k
+83,what do i pay currently in income taxes,taxes
+84,give me the specifics on my federal taxes,taxes
+85,set a pto request for april 1st and 2nd,pto_request
+86,what time is my meeting with steve,meeting_schedule
+87,when do i get my next day off,next_holiday
+88,i need the data and price from my state taxes,taxes
+89,what's my irs bill going to look like,taxes
+90,"i have a new job, help me with my 401k rollover",rollover_401k
+91,how do you set up direct deposit,direct_deposit
+92,any meetings on the schedule today,meeting_schedule
+93,what time is my meeting with fred scheduled for,meeting_schedule
+94,do i have any meetings today between 2 and 3,meeting_schedule
+95,list my insurance benefits,insurance
+96,what's needed to direct deposit my paycheck,direct_deposit
+97,how to activate direct deposit to chase account,direct_deposit
+98,search google for how to set up direct deposit,direct_deposit
+99,did i schedule any meetings for today,meeting_schedule
+100,where can i find my w-2,w2
+101,how do i get direct deposit for my paycheck,direct_deposit
+102,what's my insurance benefits like,insurance
+103,when is my next day off,next_holiday
+104,i just changed jobs and need help with my 401k rollover,rollover_401k
+105,what is the name of the insurance plan that i'm enrolled in,insurance
+106,"when is the upcoming holiday, please",next_holiday
+107,"what kind of insurance plan am i enrolled in, please",insurance
+108,do you know anything about my income,income
+109,would you tell me about my income,income
+110,i need to know where to get w2,w2
+111,how do i set up direct deposit for my old national account,direct_deposit
+112,where can i find my w-2 form,w2
+113,please tell me when is the next holiday here,next_holiday
+114,how do i get help with a vacation itinerary,pto_request
+115,i recently took a new job and need help with my 401k rollover,rollover_401k
+116,when do i get my paycheck,payday
+117,i must rollover my 401k,rollover_401k
+118,how much am i getting back from work,income
+119,i would like to take a paid time off for february 7 and 8,pto_request
+120,how much will i pay in federal taxes,taxes
+121,please tell my what insurance plan i registered for,insurance
+122,can you put in a pto request for the 5th of june to june 8th,pto_request
+123,about how many meetings am i attending between 12 and 3 today,meeting_schedule
+124,help me to transfer my 401k,rollover_401k
+125,what is my payment going to be,payday
+126,how different will my state taxes be,taxes
+127,can you explain to me how to rollover my 401k,rollover_401k
+128,how can i make a vacation request,pto_request
+129,what kind of meetings do i have today,meeting_schedule
+130,when can i expect my next day off,next_holiday
+131,"i want to rollover my 401k , can i",rollover_401k
+132,what is the aid i get from these health benefits,insurance
+133,what's my paycheck going to be,payday
+134,is it payday,payday
+135,do i meet with joan today,meeting_schedule
+136,what's my pay,income
+137,i need to make a vacation request; how,pto_request
+138,i'm intereted in requesting pto from april 1-5,pto_request
+139,"if i want to direct deposit my paycheck, what info do i need",direct_deposit
+140,when is the next time i'll receive a paycheck,payday
+141,what day is our next day off,next_holiday
+142,how much money do i have coming in each month,income
+143,what is my current net salary,income
+144,what is my next payday,payday
+145,are there meetings schedules today between noon and one,meeting_schedule
+146,what's my federal tax this year,taxes
+147,how can i turn on direct deposit,direct_deposit
+148,look up when my payday is supposed to be,payday
+149,what day do i get paid,payday
+150,how to direct deposit my paycheck,direct_deposit
+151,how would one make a vacation request,pto_request
+152,i need help making a pto request for march 3-10,pto_request
+153,i must know the next holiday,next_holiday
+154,tell me what my federal taxes amount to,taxes
+155,is there a way to roll over my 401k,rollover_401k
+156,tell me what my health plan is called,insurance
+157,how is a vacation request done,pto_request
+158,find out for me when the next holiday will be,next_holiday
+159,i want to know what health plan i'm currently on,insurance
+160,i wanna know when my meeting is with dan,meeting_schedule
+161,"which health plan do i have, again",insurance
+162,how should i rollover my 401k,rollover_401k
+163,what is the date i get paid,payday
+164,which holiday do we celebrate next,next_holiday
+165,can you put in a pto request for march 7th to the 9th,pto_request
+166,where would my w2 be found so i can do my taxes,w2
+167,how do i know my insurance benefits,insurance
+168,was is my salary,income
+169,when should i expect my next paycheck,payday
+170,are there any meetings on my calendar today,meeting_schedule
+171,what will i make this year,income
+172,what is the tax amount,taxes
+173,"i would like to set up a direct deposit, please tell me how",direct_deposit
+174,can i put in a pto request for december 25th to january 1st,pto_request
+175,how much does it seem my state taxes will be,taxes
+176,when am i paid or how often,payday
+177,i need to know my tax rate,taxes
+178,how much money do i make at my job,income
+179,what do i get taxed at my income level,income
+180,do i have any meetings today between 4 and 5,meeting_schedule
+181,give me info on my health plan,insurance
+182,"i think dan scheduled a meeting today with me, can you double check please",meeting_schedule
+183,tell me when my next day off is,next_holiday
+184,tell me how much my state taxes amount to,taxes
+185,when is my meeting with roger,meeting_schedule
+186,what meetings are on my calendar,meeting_schedule
+187,what is my current gross salary,income
+188,set up direct deposit for me,direct_deposit
+189,how much are taxes on this,taxes
+190,tell me how much money i'm earning at my job,income
+191,i'd like to have my paycheck direct deposited to my chase account,direct_deposit
+192,how much is my salary,income
+193,can you show me how to set up direct deposit,direct_deposit
+194,"i got a new job, can you help me with my 401k rollover",rollover_401k
+195,how long is it until payday,payday
+196,whats the total of my federal taxes,taxes
+197,set my paycheck up for direct deposit,direct_deposit
+198,when do i get my next pay check,payday
+199,can i move my 401k to an ira,rollover_401k
+200,i would like to know where i can find my w2 for tax reasons,w2
+201,any word on my healthcare plan,insurance
+202,where do i get my w2 form from,w2
+203,tell me about my income this week,income
+204,can you show me how to set up my paycheck to be direct deposit to my first hawaiian bank account,direct_deposit
+205,i would like to know what my salary is at this time,income
+206,tell me what the tax amount is,taxes
+207,i need to know when's the next holiday,next_holiday
+208,how do i relocate my 401k,rollover_401k
+209,how much do i owe for state taxes,taxes
+210,how are my federal taxes looking this year,taxes
+211,i'd like for their to be a pto request for me made for the dates june 4th to june 8th,pto_request
+212,what's the next holiday,next_holiday
+213,i got to know how long until the next day off,next_holiday
+214,please tell me what the next holiday is,next_holiday
+215,i have just switched jobs and need assistance with my 401k rollover,rollover_401k
+216,"which insurance plan am i enrolled in, please",insurance
+217,when is my pay period,payday
+218,"i need to take some time off, can i have the next week off",next_holiday
+219,when is the next time off for a holiday here,next_holiday
+220,what kind of tax do i pay,taxes
+221,does march have a holiday,next_holiday
+222,what's the next scheduled holiday at this job,next_holiday
+223,when is my meeting with jack for,meeting_schedule
+224,my new job requires that i rollover my 401k,rollover_401k
+225,what insurance plan am i enrolled in,insurance
+226,where can i find my tax form to report what i earn,w2
+227,what steps do i need to do to set up direct deposit,direct_deposit
+228,what am i paying in taxes,taxes
+229,what is the protocol for requesting a vacation,pto_request
+230,tell me when i last got paid,payday
+231,i need to download my w-2 form,w2
+232,talk to me about the total of my state taxes,taxes
+233,how much longer until the next payday,payday
+234,what is the amount of money that i have to pay in taxes,taxes
+235,help me get a w2 to do my taxes,w2
+236,i must know where to get my w2,w2
+237,what is the form i need to report my earnings,income
+238,i have a new job now and need help with rolling over my 401k,rollover_401k
+239,what is my income this year,income
+240,when did i get my check last,payday
+241,what is the amount of my state taxes,taxes
+242,where are w-2 forms given,w2
+243,how do i go about setting up paycheck direct deposit,direct_deposit
+244,"what type of insurance plan am i enrolled in, please",insurance
+245,when will i receive my w2,w2
+246,what day will my paycheck come,payday
+247,where's my w-2 tax form,w2
+248,when's my next paycheck coming in,payday
+249,direct deposit instructions,direct_deposit
+250,what time is my meeting with design team scheduled for,meeting_schedule
+251,when is the next holiday in this country,next_holiday
+252,how can i learn how to use direct deposit,direct_deposit
+253,how do i ask to have a vacation,pto_request
+254,is a meeting with ruth on my schedule today,meeting_schedule
+255,i have a new job and need direction with my 401k rollover,rollover_401k
+256,when do we have free day,next_holiday
+257,i'm curious what health plan i'm on,insurance
+258,do i have any meetings coming up with dan,meeting_schedule
+259,"i need some help with transferring my 401k, can you help",rollover_401k
+260,may i know my insurance benefits,insurance
+261,what's my salary for this year,income
+262,when was i last paid,payday
+263,what day's my pay coming next,payday
+264,what's the damage on my federal tax return,taxes
+265,what do i need to set up direct deposit,direct_deposit
+266,"i would like to hear a list of my insurance benefits, please",insurance
+267,will you help me figure out how to transfer my 401k,rollover_401k
+268,i want to set up direct deposit,direct_deposit
+269,tell me how to make a vacation request,pto_request
+270,please look up the next holiday for me,next_holiday
+271,i need to know the date my next paycheck will be here,payday
+272,i wanna know my next paycheck,payday
+273,i'd like to go on vacation,pto_request
+274,on what day is my meeting with dr lee,meeting_schedule
+275,exactly what time is my meeting with robin scheduled for on,meeting_schedule
+276,tell me how to set up a direct deposit,direct_deposit
+277,how do i go about getting direct deposit in my usaa account,direct_deposit
+278,how much money am i making this year at work,income
+279,how many days until the next holiday arrives,next_holiday
+280,is it ok if i use some of my pto on may 24th to may 29th,pto_request
+281,what is the definition of my health benefits,insurance
+282,when is payday,payday
+283,what is the date of my last paycheck,payday
+284,on what date did i get paid last,payday
+285,remind me of which insurance plan i'm currently enrolled in,insurance
+286,what do i take home,income
+287,i want to know when to expect my next paycheck,payday
+288,can you tell me my health plan,insurance
+289,tell me how to get my 401k rolled over,rollover_401k
+290,how can i have my paycheck directly deposited in my account,direct_deposit
+291,where can i locate my w2 so i can do my taxes,w2
+292,what taxes will i owe from my income,taxes
+293,"when is the next scheduled holiday, please",next_holiday
+294,what is the price of my state taxes that i owe,taxes
+295,what information do i need to direct deposit my paycheck,direct_deposit
+296,"what day is our next free day on the calendar, please",next_holiday
+297,how much do i earn a year,income
+298,can i get my w-2 online,w2
+299,when is my meeting with jim scheduled for,meeting_schedule
+300,how do i do a 401(k) rollover,rollover_401k
